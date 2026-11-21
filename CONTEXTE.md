@@ -217,3 +217,9 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Metricool : post du 17 nov. 18 h (« protéger un contenu numérique », générique) publié sur les 5 destinations. Prévus : 18, 19, 20, 21, 22, 24, 25, 27, 29 nov.
 - YouTube : aucun commentaire de visiteur sans réponse ; le commentaire épinglé DevLink contient encore « [LIEN DE DÉMONSTRATION] » (déjà signalé).
 - Pas de nouveau post, crédits ElevenLabs inchangés (≈ 2 650).
+
+### Routine du 21 nov. (soir, rattrapage des 18 à 21 nov.)
+- **Problème : « You have reached your Metricool account limit. »** Les posts du 19 nov. (OrientaML), 20 nov. (réservation de bus) et 21 nov. (sécurité) sont en ERREUR sur les 5 destinations (non publiés). Le post du 18 nov. a été publié normalement. Les posts du 22, 24, 25, 27 et 29 nov. sont encore « Pending » et vont très probablement échouer pour la même raison.
+- Cause probable : quota mensuel de publications du forfait gratuit Metricool atteint. Rien n'a été reprogrammé (la limite bloquerait aussi une reprogrammation en novembre). Options : attendre le début de décembre pour reprogrammer les posts échoués, ou voir le forfait dans Metricool.
+- YouTube : aucun commentaire de visiteur sans réponse ; le commentaire épinglé DevLink contient toujours « [LIEN DE DÉMONSTRATION] ».
+- Pas de nouveau post, crédits ElevenLabs inchangés (≈ 2 650).
