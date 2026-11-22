@@ -223,3 +223,7 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Cause probable : quota mensuel de publications du forfait gratuit Metricool atteint. Rien n'a été reprogrammé (la limite bloquerait aussi une reprogrammation en novembre). Options : attendre le début de décembre pour reprogrammer les posts échoués, ou voir le forfait dans Metricool.
 - YouTube : aucun commentaire de visiteur sans réponse ; le commentaire épinglé DevLink contient toujours « [LIEN DE DÉMONSTRATION] ».
 - Pas de nouveau post, crédits ElevenLabs inchangés (≈ 2 650).
+
+### Routine du 22 nov. (soir)
+- Le post du 22 nov. (idées reçues) est aussi en ERREUR (limite Metricool). Échecs à reprogrammer en décembre : 19 nov. OrientaML (id 420875770), 20 nov. bus (420875812), 21 nov. sécurité (420893717), 22 nov. idées reçues (412715954). En attente et à risque : 24 (420893826), 25 (412715987), 27 (420893856), 29 nov. (420893881).
+- Plan annoncé à l'utilisateur : reprogrammer en décembre, en espaçant, sauf avis contraire. Aucune réponse de l'utilisateur à ce jour. Pas d'autre action (aucun commentaire YouTube de visiteur à traiter).
