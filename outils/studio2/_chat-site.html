@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mont;font-weight:900;src:url(assets/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(assets/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(assets/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(assets/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(assets/inter-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#0B141A;font-family:Inter,sans-serif}
+#stage{position:absolute;inset:0;overflow:hidden;background:#0B141A}
+#wall{position:absolute;inset:0;background:radial-gradient(900px 700px at 20% 18%,rgba(255,90,0,.16),transparent 70%),radial-gradient(800px 800px at 90% 80%,rgba(255,170,0,.10),transparent 70%),#0B141A}
+#head{position:absolute;left:0;top:0;width:1080px;height:230px;background:#202C33;z-index:5;display:flex;align-items:flex-end;padding:0 36px 28px;gap:26px;box-shadow:0 8px 30px rgba(0,0,0,.45)}
+#head img{width:130px;height:130px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:4px solid #FF6A00}
+#head .n{color:#E9EDEF;font-weight:700;font-size:46px;line-height:1.1}
+#head .s{color:#25D366;font-weight:600;font-size:30px;margin-top:6px}
+#chat{position:absolute;left:0;top:0;width:1080px;padding:270px 40px 0;display:flex;flex-direction:column;gap:26px}
+.m{max-width:800px;padding:26px 34px;border-radius:34px;font-size:50px;line-height:1.28;color:#E9EDEF;opacity:0;transform-origin:50% 100%;position:relative}
+.m.in{background:#202C33;align-self:flex-start;border-top-left-radius:8px;transform-origin:0 100%}
+.m.out{background:#005C4B;align-self:flex-end;border-top-right-radius:8px;transform-origin:100% 100%}
+.m b{font-family:Mont;font-weight:900;color:#FFC23C}
+.m .tm{display:block;text-align:right;font-size:26px;color:rgba(233,237,239,.6);margin-top:8px}
+.typ{position:absolute;opacity:0;padding:34px 40px;border-radius:34px;display:flex;gap:14px;z-index:3}
+.typ.in{background:#202C33;border-top-left-radius:8px}.typ.out{background:#005C4B;border-top-right-radius:8px}
+.typ i{width:20px;height:20px;border-radius:50%;background:#9AA6AE;display:block}
+#hook{position:absolute;left:0;right:0;top:760px;text-align:center;z-index:9;font-family:Mont;font-weight:900;font-size:104px;line-height:1.08;color:#fff;text-shadow:0 8px 40px rgba(0,0,0,.7);padding:0 50px}
+#hook span{color:#FF7A00}
+#hookbg{position:absolute;inset:0;background:rgba(5,10,13,.78);z-index:8;opacity:0}
+#note{position:absolute;left:0;right:0;bottom:36px;text-align:center;color:rgba(233,237,239,.55);font-size:28px;z-index:6}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:20;pointer-events:none}
+#end{position:absolute;inset:0;opacity:0;z-index:12;background:radial-gradient(900px 700px at 50% 38%,rgba(255,90,0,.30),transparent 70%),#0a0a0a;text-align:center}
+#end .lg{position:absolute;left:0;top:470px;width:1080px;height:360px;background:url(assets/endcard.jpg) 0 -560px/1080px 1920px no-repeat;-webkit-mask-image:radial-gradient(ellipse 52% 50% at 50% 50%,#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 52% 50% at 50% 50%,#000 45%,transparent 100%)}
+#end .t1{position:absolute;left:0;right:0;top:850px;font-family:Mont;font-weight:900;font-size:66px;color:#fff;line-height:1.1}
+#end .pill{position:absolute;left:50%;top:965px;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(90deg,#FF4D00,#FFB300);color:#0A0A0A;font-family:Mont;font-weight:900;font-size:62px;padding:22px 54px;border-radius:70px;box-shadow:0 10px 50px rgba(255,100,0,.45)}
+#end .t2{position:absolute;left:0;right:0;top:1120px;font-size:34px;color:rgba(255,255,255,.7)}
+#masc{position:absolute;left:50%;bottom:-30px;height:690px;z-index:14;opacity:0;transform-origin:50% 100%}
+#bar{position:absolute;left:0;top:0;height:8px;background:linear-gradient(90deg,#FF3D00,#FFAA00);z-index:30}
+</style></head><body><div id="stage"><div id="wall"></div>
+<div id="head"><img src="assets/abdoul.jpg"><div><div class="n">Abdoul · Aken</div><div class="s">en ligne</div></div></div>
+<div id="chat"></div><div id="note">Conversation illustrée</div>
+<div id="hookbg"></div><div id="hook"></div><div id="end"><div class="lg"></div><div class="t1">Écris-nous sur WhatsApp</div><div class="pill">+223 66 37 82 13</div><div class="t2">Sites · Boutiques en ligne · Applications · Logiciels</div></div><img id="masc" src="assets/mascotte_clin.png"><div id="flash"></div><div id="bar"></div></div>
+<script>
+const C={"dur": 22.0, "end": 19.4, "hook": {"start": 0.0, "end": 1.6, "html": "UN CLIENT TE DEMANDE<br><span>UN SITE POUR SON COMMERCE</span> 👀"}, "msgs": [{"side": "in", "at": 1.5, "time": "10:41", "html": "Salut 👋 j'ai un commerce, vous pouvez me faire un site&nbsp;?"}, {"side": "out", "typ": 3.3, "at": 4.1, "time": "10:42", "html": "Oui bien sûr ! Site vitrine, <b>boutique en ligne</b>, application 👌 Tu fais quoi comme activité&nbsp;?", "punch": true}, {"side": "in", "at": 6.9, "time": "10:42", "html": "Je vends des vêtements 👗"}, {"side": "out", "typ": 8.0, "at": 8.8, "time": "10:43", "html": "Parfait 🔥 On prépare ta boutique avec paiement <b>Wave</b> et <b>Orange Money</b> 📱", "punch": true}, {"side": "in", "at": 11.8, "time": "10:43", "html": "Et si j'ai une question après&nbsp;?"}, {"side": "out", "typ": 12.9, "at": 13.7, "time": "10:44", "html": "On te suit <b>après la livraison</b> 🤝 Tu n'es jamais seul", "punch": true}, {"side": "in", "at": 16.0, "time": "10:45", "html": "Ok je veux le mien 🙌"}, {"side": "out", "typ": 17.0, "at": 17.7, "time": "10:45", "html": "Écris-nous sur <b>WhatsApp</b> 👇 Notre assistant te répond"}]};
+const chat=document.getElementById('chat'),els=[],typs=[];
+C.msgs.forEach((m,i)=>{const d=document.createElement('div');d.className='m '+m.side;d.innerHTML=m.html+'<span class="tm">'+m.time+(m.side==='out'?' ✓✓':'')+'</span>';chat.appendChild(d);els.push(d);
+ const t=document.createElement('div');t.className='typ '+m.side;t.innerHTML='<i></i><i></i><i></i>';chat.appendChild(t);typs.push(t);});
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+const back=x=>{x=Math.min(Math.max(x,0),1);const c1=2.2,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+let pos=[];
+function layout(){chat.style.transform='none';pos=els.map(e=>({top:e.offsetTop,h:e.offsetHeight,w:e.offsetWidth,out:e.classList.contains('out')}));
+ typs.forEach((t,i)=>{t.style.top=pos[i].top+'px';t.style[pos[i].out?'right':'left']='40px';});}
+function render(t){
+ if(!pos.length)layout();
+ const hookT=C.hook;let hb=0;
+ // hook
+ const hk=document.getElementById('hook'),hbg=document.getElementById('hookbg');
+ if(t<hookT.end){const a=ease((t-hookT.start)/0.25),o=1-ease((t-(hookT.end-0.25))/0.25);hk.innerHTML=hookT.html;hk.style.opacity=Math.min(a,o);hk.style.transform='scale('+(0.7+0.3*back((t-hookT.start)/0.45))+')';hbg.style.opacity=Math.min(a,o)}else{hk.style.opacity=0;hbg.style.opacity=0}
+ // messages
+ let lastBottom=0,punch=1;
+ C.msgs.forEach((m,i)=>{const e=els[i],ty=typs[i];
+  const k=(t-m.at)/0.32;
+  if(t>=m.at){e.style.opacity=Math.min(1,k*3);let s=0.6+0.4*back(k);if(m.punch&&t>m.at+0.25&&t<m.at+0.75){s*=1+0.06*Math.sin((t-m.at-0.25)/0.5*Math.PI)}e.style.transform='scale('+s+')';lastBottom=Math.max(lastBottom,pos[i].top+pos[i].h);
+}else{e.style.opacity=0}
+  if(m.typ!==undefined&&t>=m.typ&&t<m.at){ty.style.opacity=1;const b=Math.floor((t*3.2)%3);ty.children[0].style.opacity=b==0?1:.35;ty.children[1].style.opacity=b==1?1:.35;ty.children[2].style.opacity=b==2?1:.35}else ty.style.opacity=0});
+ let sc=0,prev=0;C.msgs.forEach((m,i)=>{const bt=(m.typ!==undefined)?m.typ:m.at;const need=Math.max(prev,pos[i].top+pos[i].h+30-1560);if(t>=bt){sc=prev+(need-prev)*ease((t-bt)/0.4)}prev=need});
+ chat.style.transform='translateY('+(-sc)+'px)';
+ document.getElementById('stage').style.transform='none';
+ // end card
+ const e0=C.end,ee=document.getElementById('end'),mc=document.getElementById('masc');
+ ee.style.opacity=ease((t-e0)/0.35);
+ const mk=(t-(e0+0.5))/0.55;mc.style.opacity=mk>0?1:0;const ms=0.2+0.8*back(mk);mc.style.transform='translateX(-50%) scale('+ms+') rotate('+(mk>1?Math.sin((t-e0)*2.2)*1.5:0)+'deg)';
+ // flash on hook start & end
+ document.getElementById('flash').style.opacity=Math.max(0,0.5-(t-0)/0.12*0.5)*(t<0.12?1:0)+(t>e0&&t<e0+0.15?0.35*(1-(t-e0)/0.15):0);
+ document.getElementById('bar').style.width=(t/C.dur*1080)+'px';
+}
+</script></body></html>
