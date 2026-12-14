@@ -12,4 +12,16 @@ VIDEOS = {
    dict(side='in',  at=16.0, time='10:45', html='Ok je veux le mien 🙌'),
    dict(side='out', typ=17.0, at=17.7, time='10:45', html='Écris-nous sur <b>WhatsApp</b> 👇 Notre assistant te répond'),
   ]),
+ "chat-resto": dict(dur=22.0, end=19.4,
+  hook=dict(start=0.0, end=1.6, html='UN RESTAURATEUR<br><span>VEUT UNE APPLI</span> 🍽️'),
+  msgs=[
+   dict(side='in',  at=1.5,  time='15:12', html='Salut 👋 je veux une application pour mon restaurant 🍽️'),
+   dict(side='out', typ=3.3, at=4.1,  time='15:12', html='Super idée ! Commandes, réservations, menu en ligne… Qu\'est-ce qui te serait le plus <b>utile</b>&nbsp;?', punch=True),
+   dict(side='in',  at=7.0,  time='15:13', html='Que mes clients commandent depuis leur téléphone 📱'),
+   dict(side='out', typ=8.2, at=9.0,  time='15:13', html='On peut faire ça ✅ <b>Commande en ligne</b> et paiement Wave ou Orange Money', punch=True),
+   dict(side='in',  at=12.0, time='15:14', html='Et si ça bug&nbsp;?'),
+   dict(side='out', typ=13.0, at=13.8, time='15:14', html='On reste là <b>après la livraison</b> 🤝 Tu nous écris sur WhatsApp', punch=True),
+   dict(side='in',  at=16.2, time='15:15', html='Ok, je vous écris maintenant 🙌'),
+   dict(side='out', typ=17.1, at=17.8, time='15:15', html='On t\'attend 👇 Notre assistant te répond <b>directement</b>'),
+  ]),
 }

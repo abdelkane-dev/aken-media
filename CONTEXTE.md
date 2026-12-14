@@ -245,3 +245,10 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Quota Metricool : se réinitialise chaque mois (confirmé par l'utilisateur).
 - Outils open source cités dans la vidéo modèle de l'utilisateur (pour son PC, sans carte graphique, Intel Iris Xe) : OpenWhispr, Cap, Voicebox/VoiceStudio, AppFlowy, OpenProject, Cal.com, Chatwoot, Open Generative AI. Rien d'installé ici (pas de GPU, réseau limité). L'accès à `static.metricool.com` a été ajouté à l'environnement pour récupérer la mascotte.
 - Connecteur ElevenLabs : demande de reconnexion avec plus de droits (utilisation du compte non lisible) ; pas de voix off dans les deux nouvelles vidéos (musique originale + bruitages).
+
+### Rattrapage du 13-14 déc. (la session a été relancée plusieurs fois, routines groupées)
+- Metricool : posts anciens publiés normalement (8 déc. sécurité, 10 déc. idées reçues, 12 déc. 3G). Restent à partir : 14 déc. 18 h réservation, 16 déc. 10 h e-learning (anciennes vidéos, ancien numéro, laissées telles quelles).
+- Nouveaux posts (numéro 66 37 82 13, aucun prix, étiquette IA) : 15 déc. 10 h `kin-whatsapp` (id 467942625) ; 18 déc. 10 h `chat-resto` (id 467943774). Déjà publiés le 4 déc. : `chat-site`, `kin-google`.
+- Le post `kin-whatsapp` prévu le 5 déc. n'avait jamais été programmé (session interrompue) : corrigé.
+- Commentaires YouTube : aucun commentaire de visiteur sans réponse. Le commentaire épinglé DevLink contient toujours « [LIEN DE DÉMONSTRATION] ».
+- Idées de prochains formats : avant/après, faux message de client mécontent, « 3 outils gratuits ». Calendrier à compléter : 13, 17, 19-20 déc. et suivants.
