@@ -252,3 +252,8 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Le post `kin-whatsapp` prévu le 5 déc. n'avait jamais été programmé (session interrompue) : corrigé.
 - Commentaires YouTube : aucun commentaire de visiteur sans réponse. Le commentaire épinglé DevLink contient toujours « [LIEN DE DÉMONSTRATION] ».
 - Idées de prochains formats : avant/après, faux message de client mécontent, « 3 outils gratuits ». Calendrier à compléter : 13, 17, 19-20 déc. et suivants.
+
+### 14 déc. : décembre rempli (demande de l'utilisateur : « remplis tout le mois de décembre »)
+- 8 nouvelles vidéos (numéro 66 37 82 13, aucun prix, étiquette IA), une tous les 2 jours pour éviter la limite mensuelle de Metricool (≈ 20 posts en décembre) : 17 déc. 10 h `kin-outils` (3 outils gratuits, id 467957727) ; 19 déc. 18 h `chat-lent` (467957868) ; 21 déc. 10 h `kin-excel` (467958007) ; 23 déc. 18 h `chat-rdv` (467958122) ; 25 déc. 10 h `kin-mdp` (467958225) ; 27 déc. 18 h `chat-formation` (467958341) ; 29 déc. 10 h `kin-annee` (467958509) ; 31 déc. 18 h `chat-bonneannee` (467958598).
+- Calendrier de décembre complet : 14 réservation (ancienne), 15 kin-whatsapp, 16 e-learning (ancienne), 17 à 31 comme ci-dessus (1 jour sur 2). Si la limite n'est pas atteinte vers le 25 déc., ajouter des posts les jours intercalaires.
+- Janvier : à voir avec l'utilisateur.
