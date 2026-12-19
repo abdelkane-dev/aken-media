@@ -257,3 +257,9 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - 8 nouvelles vidéos (numéro 66 37 82 13, aucun prix, étiquette IA), une tous les 2 jours pour éviter la limite mensuelle de Metricool (≈ 20 posts en décembre) : 17 déc. 10 h `kin-outils` (3 outils gratuits, id 467957727) ; 19 déc. 18 h `chat-lent` (467957868) ; 21 déc. 10 h `kin-excel` (467958007) ; 23 déc. 18 h `chat-rdv` (467958122) ; 25 déc. 10 h `kin-mdp` (467958225) ; 27 déc. 18 h `chat-formation` (467958341) ; 29 déc. 10 h `kin-annee` (467958509) ; 31 déc. 18 h `chat-bonneannee` (467958598).
 - Calendrier de décembre complet : 14 réservation (ancienne), 15 kin-whatsapp, 16 e-learning (ancienne), 17 à 31 comme ci-dessus (1 jour sur 2). Si la limite n'est pas atteinte vers le 25 déc., ajouter des posts les jours intercalaires.
 - Janvier : à voir avec l'utilisateur.
+
+### Routines du 15 au 19 déc. (lues ensemble le 19 déc.)
+- Publications 15 (kin-whatsapp), 16 (e-learning), 17 (kin-outils), 18 (chat-resto) et 19 déc. 18h (chat-lent) : toutes PUBLISHED sur les 5 réseaux, aucun échec. Prochain : 21 déc. 10h (kin-excel, en attente).
+- Calendrier rempli jusqu'au 31 déc. ; quota Metricool OK. Jours intermédiaires (20, 22, 24, 26, 28, 30) à ajouter seulement si le quota le permet vers le 25.
+- Commentaires YouTube : aucun sans réponse du propriétaire. Commentaire épinglé DevLink toujours avec « [LIEN DE DÉMONSTRATION] » (à corriger par Abdoul).
+- Statistiques/concurrents non consultés (économie de crédits vidIQ). Janvier : attendre l'accord d'Abdoul.
