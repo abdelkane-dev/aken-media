@@ -263,3 +263,7 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Calendrier rempli jusqu'au 31 déc. ; quota Metricool OK. Jours intermédiaires (20, 22, 24, 26, 28, 30) à ajouter seulement si le quota le permet vers le 25.
 - Commentaires YouTube : aucun sans réponse du propriétaire. Commentaire épinglé DevLink toujours avec « [LIEN DE DÉMONSTRATION] » (à corriger par Abdoul).
 - Statistiques/concurrents non consultés (économie de crédits vidIQ). Janvier : attendre l'accord d'Abdoul.
+
+### Routine du 20 déc.
+- 19 déc. 18h (chat-lent) publié sur les 5 réseaux. Prochains : 21 déc. 10h (kin-excel) et 23 déc. 18h (chat-rdv), en attente, aucun échec.
+- Commentaires YouTube : rien sans réponse. Pas de stats ni de veille concurrents (économie de crédits).
