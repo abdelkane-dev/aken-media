@@ -267,3 +267,7 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 ### Routine du 20 déc.
 - 19 déc. 18h (chat-lent) publié sur les 5 réseaux. Prochains : 21 déc. 10h (kin-excel) et 23 déc. 18h (chat-rdv), en attente, aucun échec.
 - Commentaires YouTube : rien sans réponse. Pas de stats ni de veille concurrents (économie de crédits).
+
+### Routine du 21 déc.
+- 21 déc. 10h (kin-excel) publié sur les 5 réseaux. Prochains : 23 déc. 18h (chat-rdv), 25 déc. 10h (kin-mdp), en attente, aucun échec.
+- Commentaires YouTube : rien de nouveau sans réponse. Pas de stats ni de veille (économie de crédits).
