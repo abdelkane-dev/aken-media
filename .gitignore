@@ -1,0 +1,6 @@
+__pycache__/
+outils/studio2/_*.html
+outils/studio2/build/
+outils/studio2/assets/*.jpg
+outils/studio2/assets/*.png
+outils/studio2/assets/*.wav
