@@ -9,4 +9,13 @@ FACE = {
   cards=[dict(cls='code', at=4.0, to=5.2, x=30, y=120, rot=-2, type=.9, html="function boutique() {\n  return <Panier />;\n}"),
          dict(cls='cta', at=10.95, to=13.6, x=165, y=1270, rot=0, html="Réponds en commentaire"),
          dict(cls='sig', at=11.3, to=13.6, x=300, y=1410, rot=0, html="Abdoul, développeur · akendev.com")]),
+ # Version finale : 3 scènes vidIQ (MiniMax H3) assemblées + voix clonée (changeur de voix ElevenLabs, même rythme que la voix d'origine)
+ "face-ia-dev-2": dict(dur=12.15, cuts=[3.917, 7.0, 10.45], hits=[0.12, 5.1, 9.89],
+  zoom=[(0, 0.55, .22), (0.55, 3.9167, .04), (3.9167, 5.05, .14), (5.05, 7.0, .30), (7.0, 9.45, .06), (9.45, 10.45, .30), (10.45, 12.3, .10)],
+  seg=[(0.12, 0.40, "*Non."), (0.68, 3.68, "L'intelligence artificielle ne va pas *remplacer les *développeurs"),
+       (3.95, 4.95, "Elle *écrit *du_code"), (5.1, 6.79, "mais elle ne_connaît_pas *ton_client"),
+       (7.20, 7.54, "Moi,"), (7.65, 9.02, "je l'utilise pour aller *plus *vite"), (9.89, 10.37, "*Et *toi ?")],
+  cards=[dict(cls='code', at=4.1, to=5.05, x=30, y=120, rot=-2, type=.7, html="function boutique() {\n  return <Panier />;\n}"),
+         dict(cls='cta', at=10.85, to=12.3, x=165, y=1270, rot=0, html="Réponds en commentaire"),
+         dict(cls='sig', at=11.05, to=12.3, x=300, y=1410, rot=0, html="Abdoul, développeur · akendev.com")]),
 }
