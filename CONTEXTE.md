@@ -313,3 +313,10 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Mesuré, pas écouté : la voix et la bouche doivent être validées à l'oreille par Abdoul.
 - **RÈGLE (Abdoul, 22 déc.) : toutes les prochaines vidéos suivent ce modèle** (lui qui parle, bouge et tape sur son ThinkPad, voix clonée, écrans d'info, actu/opinion) et s'améliorent selon les résultats du public. Comparer à 24 h, 72 h et 7 jours : vues, durée regardée, commentaires, partages, abonnés, face aux anciennes vidéos.
 - **Livrer léger** : export final x264 CRF 24 + léger débruitage = 9 Mo pour 54 s (34 Mo avant), SSIM 0,99.
+
+### Routine du 22 déc. (soir)
+- Metricool : « Voyager » (480317930) publiée à 12h08 sur les 5 destinations, sans échec. Liens : facebook.com/reel/1164524003007380, instagram.com/reel/DhQBNDsT524, tiktok.com/@abdelkane_dev/video/7722099503980891414, youtube.com/shorts/xOx3uHZZEMg. Prévus : 23, 25, 27, 29, 31 déc.
+- Statistiques de Voyager pas encore remontées dans Metricool après 7 h 40 (TikTok s'arrête au 18 déc., YouTube ne renvoie rien).
+- **Base de comparaison (anciennes vidéos, 1er-21 déc., 15 par réseau, valeur médiane)** : TikTok 624 vues (max 1 224) ; Facebook 48 vues, 3 s regardées en moyenne ; Instagram 4 vues (max 112), souvent 80 % ou plus de départs avant 3 s. Presque aucun commentaire ni partage. À battre : durée regardée et commentaires d'abord.
+- Commentaires YouTube NON lus : 3 crédits vidIQ restants, lecture = 5, crédits du jour déjà réclamés. À reprendre dès que le solde le permet. Concurrents non lancés pour la même raison.
+- Textes LinkedIn, X, Telegram et WhatsApp fournis à Abdoul : les préparer avec chaque nouvelle vidéo.
