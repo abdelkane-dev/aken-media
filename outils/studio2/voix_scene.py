@@ -6,12 +6,12 @@ import sys, numpy as np, parselmouth as P
 from parselmouth.praat import call
 from scipy import signal as S
 from scipy.io import wavfile
-src, out = sys.argv[1:3]; TEMPO = float(sys.argv[3]) if len(sys.argv) > 3 else 1.06
+src, out = sys.argv[1:3]; TEMPO = float(sys.argv[3]) if len(sys.argv) > 3 else 1.06; HAUT = float(sys.argv[4]) if len(sys.argv) > 4 else 2.2
 R = 48000; rng = np.random.default_rng(7); db = lambda x: 10 ** (x / 20)
 # 1a. intonation
 s = P.Sound(src); m = call(s, 'To Manipulation', .01, 65, 260); pt = call(m, 'Extract pitch tier'); n = call(pt, 'Get number of points')
 f = np.array([call(pt, 'Get value at index', i) for i in range(1, n + 1)]); t = np.array([call(pt, 'Get time from index', i) for i in range(1, n + 1)])
-med = np.median(f); st = np.clip(12 * np.log2(f / med), -5, 8); new = np.where(st > 0, st * 1.45, st * 1.15) + 2.2
+med = np.median(f); st = np.clip(12 * np.log2(f / med), -5, 8); new = np.where(st > 0, st * 1.15, st * 1.0) + HAUT
 nt = call('Create PitchTier', 'p', 0, s.duration)
 for a, b in zip(t, new): call(nt, 'Add point', float(a), float(med * 2 ** (b / 12)))
 call([m, nt], 'Replace pitch tier'); d = call('Create DurationTier', 'd', 0, s.duration); call(d, 'Add point', 0, 1 / TEMPO); call([m, d], 'Replace duration tier')

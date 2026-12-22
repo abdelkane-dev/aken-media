@@ -28,17 +28,17 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font
 <div class="a" id="ask">Normal ou pas ?</div><div id="cap"></div>
 <script>
 const CAPS=/*CAPS*/null;const $=i=>document.getElementById(i),cl=x=>Math.min(Math.max(x,0),1),eo=x=>1-(1-cl(x))**4,bk=x=>{x=cl(x);return 1+2.7*(x-1)**3+1.7*(x-1)**2};
-const S=[['s1',5.84,13.93],['s2',16.82,25.22],['s3',27.10,33.92],['s4',33.92,37.13],['s5',39.18,43.38],['s6',43.38,46.30]];let cur=-1;const TEMPO=1.06;
+const S=[['s1',6.90,11.40],['s2',15.98,26.20],['s2',27.44,28.45],['s3',30.60,33.50],['s4',33.50,38.95],['s5',40.75,44.24],['s6',44.24,48.76]];let cur=-1;const TEMPO=1;
 function up(id,t,at,o={}){const p=eo((t-at)/(o.d||.38));$(id).style.opacity=t<at?0:(o.out&&t>o.out?1-cl((t-o.out)/.16):cl((t-at)/.1));$(id).style.transform=`translateY(${(1-p)*(o.y??90)}px) scale(${1+ (o.k||0)*(t-at)})`}
 function render(t){t*=TEMPO;
- let g=false;S.forEach(([i,a,b])=>{const on=t>=a-1e-4&&t<b-1e-4;$(i).style.visibility=on?'visible':'hidden';g=g||on});
- up('op',t,6.5,{out:9.0,k:.012});up('op2',t,7.7,{out:9.0});up('pass',t,9.15,{y:700,d:.5,k:.012});$('voy').style.opacity=t>=11.0?1:0;$('voy').style.transform=`scale(${.7+.3*bk((t-11.0)/.3)})`;$('voy').style.transformOrigin='left';
- up('lt',t,16.84,{out:22.8});up('r1',t,17.88,{out:22.8});up('r2',t,19.75,{out:22.8});up('r3',t,21.5,{out:22.8});up('ada',t,23.0,{k:.015});$('lock').style.opacity=t>=24.6?1:0;$('lock').style.transform=`rotate(-3deg) scale(${1+.9*(1-eo((t-24.6)/.2))})`;
- up('ax',t,27.2);up('cen',t,30.25,{k:.012});up('dol',t,31.4);up('src',t,27.3,{y:0});
- up('p1',t,34.75,{y:0});up('p1t',t,34.85,{y:20});$('p1').style.transform=`scale(${bk((t-34.75)/.3)})`;up('p2',t,36.0,{y:0});$('p2').style.transform=`scale(${eo((t-36.0)/.6)})`;$('p2').style.transformOrigin='0 100%';up('p2t',t,36.1,{y:20});
- up('ph',t,39.2,{y:300,d:.5});up('ph2',t,40.6,{y:20});$('jauge').style.height=(eo((t-40.5)/1.6)*13)+'%';
- up('pl',t,43.95,{k:.02});$('bar').style.opacity=t>=45.75?1:0;$('bar').style.width=eo((t-45.75)/.3)*960+'px';
- up('ask',t,52.45,{y:40});
+ let g=false;S.forEach(([i])=>$(i).style.visibility='hidden');S.forEach(([i,a,b])=>{if(t>=a-1e-4&&t<b-1e-4){$(i).style.visibility='visible';g=true}});
+ up('op',t,6.9,{out:8.75,k:.012});up('op2',t,7.2,{out:8.75});up('pass',t,8.85,{y:700,d:.5,k:.012});$('voy').style.opacity=t>=10.4?1:0;$('voy').style.transform=`scale(${.7+.3*bk((t-10.4)/.3)})`;$('voy').style.transformOrigin='left';
+ up('lt',t,16.0,{out:23.75});up('r1',t,17.05,{out:23.75});up('r2',t,19.8,{out:23.75});up('r3',t,22.7,{out:23.75});up('ada',t,23.95,{k:.012});$('lock').style.opacity=t>=27.5?1:0;$('lock').style.transform=`rotate(-3deg) scale(${1+.9*(1-eo((t-27.5)/.2))})`;
+ up('ax',t,30.65);up('cen',t,31.6,{k:.012});up('dol',t,32.5);up('src',t,30.7,{y:0});
+ up('p1',t,34.4,{y:0});up('p1t',t,34.5,{y:20});$('p1').style.transform=`scale(${bk((t-34.4)/.3)})`;up('p2',t,36.45,{y:0});$('p2').style.transform=`scale(${eo((t-36.45)/.6)})`;$('p2').style.transformOrigin='0 100%';up('p2t',t,36.6,{y:20});
+ up('ph',t,40.78,{y:300,d:.5});up('ph2',t,41.8,{y:20});$('jauge').style.height=(eo((t-41.85)/1.6)*13)+'%';
+ up('pl',t,45.5,{k:.02});$('bar').style.opacity=t>=48.0?1:0;$('bar').style.width=eo((t-48.0)/.3)*960+'px';
+ up('ask',t,51.4,{y:40});
  let i=-1;CAPS.forEach((c,k)=>{if(t>=c.at&&t<c.to)i=k});
  if(i!==cur){cur=i;$('cap').innerHTML='';if(i>=0)CAPS[i].w.forEach(w=>{const s=document.createElement('span');s.textContent=w.t;$('cap').append(s)})}
  $('cap').className=g?'ink':'';

@@ -301,3 +301,11 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Image « bureau » validée le 22 déc.** (« c'est parfait »). Voix `vif2` **refusée** (« trop pâle », enregistrée ailleurs, manque de puissance).
 - **Coller la voix à l'image** (réponses d'ingénieurs du son, sound.stackexchange 30165 + forum Waves) : 1) énergie de la prise, 2) distance au micro et EQ, 3) réverbération de la même pièce sans pré-délai + fond de pièce continu. Outil : `outils/studio2/voix_scene.py` (gratuit, garde la durée, donc les lèvres). Limite : un traitement ne remplace pas une prise faite assis/debout, voix portée, téléphone à ~1 m.
 - **Règle** : à chaque critique, chercher d'abord ce que font les spécialistes, puis corriger soi-même.
+
+## 22 déc. (fin) : voix clonée gratuite + corps qui bouge
+- **Voix** : clonée à partir de ses propres vocaux (à sa demande) avec Chatterbox multilingue V3 (modèle ouvert, licence MIT, tourne sur le processeur, 0 crédit) : `outils/studio2/voix_clone.py` (exagération 0.7, cfg 0.35). Ressemblance mesurée 0,92 (0,94 entre ses propres prises). La voix et ses extraits ne vont jamais dans ce dépôt.
+- **Prononciation** : écrire à l'oreille (« Openne èï aï », « tchatte Jé Pé Té », « A, ème, dé », « l'i, a, », « Chopifaïe », « Voyadjeur »), puis vérifier par transcription (faster-whisper large-v3-turbo). Une seule génération à la fois, sinon le processeur sature.
+- **Chaîne** : `voix_clone.py` → `assemble_voix.py` → `voix_scene.py entrée sortie 1 0.6` → `captions_voyager.py` → `render.js` (variable `DEBUT` pour rendre en 3 morceaux parallèles) → `monte_voyager.py`.
+- **Corps** : Veo 3.1 Lite, 6 s en 720p sans son, 1 091 crédits : il tape sur son Lenovo ThinkPad, lit l'écran, ouvre les mains, se retourne vers la caméra. Consigne en temps minutés [00:00-00:01]… ; un seul clip donne 7 plans par recadrage.
+- **Règle** : regard sur le PC quand il tape, mains libres ensuite, ne jamais rester figé, ne pas le laisser hors écran plus de 10 s environ.
+- **Reste** : deux plans où il parle à l'écran (accroche 4,9 s, question finale 3,8 s), ≈ 2 727 crédits avec heygen-avatar6-turbo, puis validation et publication.
