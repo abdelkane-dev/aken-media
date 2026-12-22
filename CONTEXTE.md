@@ -309,5 +309,7 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Corps** : Veo 3.1 Lite, 6 s en 720p sans son, 1 091 crédits : il tape sur son Lenovo ThinkPad, lit l'écran, ouvre les mains, se retourne vers la caméra. Consigne en temps minutés [00:00-00:01]… ; un seul clip donne 7 plans par recadrage.
 - **Règle** : regard sur le PC quand il tape, mains libres ensuite, ne jamais rester figé, ne pas le laisser hors écran plus de 10 s environ.
 - **Paroles à l'écran** : heygen-avatar6-turbo, accroche 1 515 + question finale 1 212 crédits ; image de départ de la fin = dernière image du clip Veo (raccord naturel). Le montage reprend le SON EXACT des clips pour que la bouche colle à la voix.
-- **État** : vidéo finale montée (54 s), envoyée à Abdoul, NON publiée : son accord est attendu. Solde ElevenLabs estimé ≈ 650 crédits.
+- **État** : vidéo finale montée (54 s), validée par Abdoul et programmée le 22 déc. à 12h08 (Metricool 480317930) sur Facebook, Instagram, TikTok, YouTube et Google. Solde ElevenLabs estimé ≈ 650 crédits.
 - Mesuré, pas écouté : la voix et la bouche doivent être validées à l'oreille par Abdoul.
+- **RÈGLE (Abdoul, 22 déc.) : toutes les prochaines vidéos suivent ce modèle** (lui qui parle, bouge et tape sur son ThinkPad, voix clonée, écrans d'info, actu/opinion) et s'améliorent selon les résultats du public. Comparer à 24 h, 72 h et 7 jours : vues, durée regardée, commentaires, partages, abonnés, face aux anciennes vidéos.
+- **Livrer léger** : export final x264 CRF 24 + léger débruitage = 9 Mo pour 54 s (34 Mo avant), SSIM 0,99.
