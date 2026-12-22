@@ -308,4 +308,6 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Chaîne** : `voix_clone.py` → `assemble_voix.py` → `voix_scene.py entrée sortie 1 0.6` → `captions_voyager.py` → `render.js` (variable `DEBUT` pour rendre en 3 morceaux parallèles) → `monte_voyager.py`.
 - **Corps** : Veo 3.1 Lite, 6 s en 720p sans son, 1 091 crédits : il tape sur son Lenovo ThinkPad, lit l'écran, ouvre les mains, se retourne vers la caméra. Consigne en temps minutés [00:00-00:01]… ; un seul clip donne 7 plans par recadrage.
 - **Règle** : regard sur le PC quand il tape, mains libres ensuite, ne jamais rester figé, ne pas le laisser hors écran plus de 10 s environ.
-- **Reste** : deux plans où il parle à l'écran (accroche 4,9 s, question finale 3,8 s), ≈ 2 727 crédits avec heygen-avatar6-turbo, puis validation et publication.
+- **Paroles à l'écran** : heygen-avatar6-turbo, accroche 1 515 + question finale 1 212 crédits ; image de départ de la fin = dernière image du clip Veo (raccord naturel). Le montage reprend le SON EXACT des clips pour que la bouche colle à la voix.
+- **État** : vidéo finale montée (54 s), envoyée à Abdoul, NON publiée : son accord est attendu. Solde ElevenLabs estimé ≈ 650 crédits.
+- Mesuré, pas écouté : la voix et la bouche doivent être validées à l'oreille par Abdoul.
