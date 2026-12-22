@@ -271,3 +271,11 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 ### Routine du 21 déc.
 - 21 déc. 10h (kin-excel) publié sur les 5 réseaux. Prochains : 23 déc. 18h (chat-rdv), 25 déc. 10h (kin-mdp), en attente, aucun échec.
 - Commentaires YouTube : rien de nouveau sans réponse. Pas de stats ni de veille (économie de crédits).
+
+### 22 déc. : NOUVELLE DIRECTION demandée par Abdoul (lui-même à l'écran, réaliste)
+- Retour : les vidéos chat/cinétiques lassent, stats jugées inacceptables. Il veut se voir LUI, réaliste, qui parle et bouge (bureau gaming, salon), pas une mascotte. Sujets : dev, actualités tech, projets ; rapide, fort, qui convertit (clients et aussi développeurs). Concurrents à étudier : internationaux.
+- Vues médianes par vidéo (hors vidéos du 19 et 21 déc. encore jeunes sur TikTok) : TikTok 726 en nov., 624 en déc. ; Instagram 13 puis 4 ; Facebook 41 puis 48. Le style chat/cinétique n'a donc rien amélioré. Statistiques YouTube vides dans Metricool.
+- Meilleures vidéos TikTok : OrientaML (1 224 vues, 16 j'aime), « Ton business perd des clients… » (756 vues, 24 j'aime), CADEV/DevLink (25 et 16 j'aime avec peu de vues). Le vrai projet et l'histoire personnelle font réagir plus que les conseils génériques.
+- Formats qui marchent chez les créateurs dev internationaux : (a) face caméra court au bureau + écran incrusté + gros sous-titres ; (b) plan de bureau de 6 à 10 s en boucle avec liste de texte ou humour de développeur ; appel « Commente MOT, je t'envoie… ».
+- Pistes d'animation : Canva H3 Max (15 s max, parle à l'écran, voix non clonée) ; ElevenLabs environ 3 900 crédits le clip (trop cher) ; vidIQ MiniMax H3 48 crédits les 8 s.
+- Ses photos sont des données personnelles : jamais dans ce dépôt public.
