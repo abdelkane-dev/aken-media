@@ -298,3 +298,6 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Coûts réels ElevenLabs** : heygen-avatar6-turbo 303 crédits/s (arrondi à la seconde), image Seedream 5.5 212, Nano Banana 3 305, transcription ≈ 540 par prise de 97 s. Autres moteurs corps entier (HappyWan 9 090 les 15 s, Seedance 2.6 Flash 18 461) hors budget.
 - **Voix** : prises 1 et 3 montées (hésitations coupées, « Spotify » dit à la place de Shopify supprimé), débit +6 %, intonation élargie avec Praat. Habillage : `outils/studio2/news-voyager.html` + `captions_voyager.py`.
 - Reste : validation de l'image, puis UN clip face caméra de 15 s, montage, validation, publication.
+- **Image « bureau » validée le 22 déc.** (« c'est parfait »). Voix `vif2` **refusée** (« trop pâle », enregistrée ailleurs, manque de puissance).
+- **Coller la voix à l'image** (réponses d'ingénieurs du son, sound.stackexchange 30165 + forum Waves) : 1) énergie de la prise, 2) distance au micro et EQ, 3) réverbération de la même pièce sans pré-délai + fond de pièce continu. Outil : `outils/studio2/voix_scene.py` (gratuit, garde la durée, donc les lèvres). Limite : un traitement ne remplace pas une prise faite assis/debout, voix portée, téléphone à ~1 m.
+- **Règle** : à chaque critique, chercher d'abord ce que font les spécialistes, puis corriger soi-même.
