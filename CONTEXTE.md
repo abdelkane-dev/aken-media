@@ -320,3 +320,12 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Base de comparaison (anciennes vidéos, 1er-21 déc., 15 par réseau, valeur médiane)** : TikTok 624 vues (max 1 224) ; Facebook 48 vues, 3 s regardées en moyenne ; Instagram 4 vues (max 112), souvent 80 % ou plus de départs avant 3 s. Presque aucun commentaire ni partage. À battre : durée regardée et commentaires d'abord.
 - Commentaires YouTube NON lus : 3 crédits vidIQ restants, lecture = 5, crédits du jour déjà réclamés. À reprendre dès que le solde le permet. Concurrents non lancés pour la même raison.
 - Textes LinkedIn, X, Telegram et WhatsApp fournis à Abdoul : les préparer avec chaque nouvelle vidéo.
+
+### Routine du 23 déc. (soir)
+- Metricool : post du 23 déc. 18 h (réservation) publié sur les 5 destinations, sans échec. Prévus : 25, 27, 29, 31 déc.
+- Commentaires YouTube : aucun nouveau, aucun sans réponse. Aucune réponse publiée. (Reste le commentaire DevLink avec « [LIEN DE DÉMONSTRATION] » à corriger par Abdoul.)
+- **« Voyager » à environ 32 h** : TikTok 407 vues, 10 j'aime, 1 commentaire (médiane des anciennes : 624 vues, mais plus vieilles) ; Facebook 112 vues, 5 s regardées en moyenne (anciennes : 48 vues, 3 s) ; Instagram 11 vues, 2,9 s, 75 % de départs avant 3 s (anciennes : 4 vues) ; YouTube 144 vues, 3 j'aime (anciennes récentes : 35 et 1 021 vues). Partages : 0.
+- Lecture prudente : départ correct, meilleur sur Facebook et en j'aime TikTok (2,5 % des vues contre environ 1 %), mais la durée regardée reste très courte pour 54 s. Petits volumes : rien de prouvé. Metricool ne donne ni la durée regardée TikTok ni YouTube.
+- À tester dans la prochaine vidéo : 25 à 35 s, information choc dans la première seconde (texte + parole), question posée plus tôt.
+- **Sujet proposé (vérifié, à valider)** : WhatsApp bloque les assistants IA concurrents depuis mi-décembre 2026, dans la plupart des marchés ; l'Inde veut interroger Meta (18 déc.), le régulateur britannique a ordonné de maintenir les concurrents pendant son enquête (14 déc.). Cas du Mali non confirmé : ne pas l'affirmer. Sources : Storyboard18, Exchange4media, Daily Pioneer.
+- vidIQ : +20 crédits du jour, 10 utilisés, 13 restants. Recherche concurrents reportée (plafond de 10 par jour atteint).
