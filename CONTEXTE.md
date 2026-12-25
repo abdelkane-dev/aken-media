@@ -329,3 +329,14 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - À tester dans la prochaine vidéo : 25 à 35 s, information choc dans la première seconde (texte + parole), question posée plus tôt.
 - **Sujet proposé (vérifié, à valider)** : WhatsApp bloque les assistants IA concurrents depuis mi-décembre 2026, dans la plupart des marchés ; l'Inde veut interroger Meta (18 déc.), le régulateur britannique a ordonné de maintenir les concurrents pendant son enquête (14 déc.). Cas du Mali non confirmé : ne pas l'affirmer. Sources : Storyboard18, Exchange4media, Daily Pioneer.
 - vidIQ : +20 crédits du jour, 10 utilisés, 13 restants. Recherche concurrents reportée (plafond de 10 par jour atteint).
+
+### Routines des 24 et 25 déc. (soir)
+- La routine du 24 a lu les chiffres mais n'a été ni écrite ni résumée ; elle est regroupée ici.
+- Metricool : post du 25 déc. 10 h (mots de passe) publié sur les 5 destinations, sans échec. Prévus : 27, 29, 31 déc.
+- Commentaires YouTube : aucun nouveau, aucun sans réponse. Aucune réponse publiée.
+- **« Voyager » à environ 80 h** : Facebook 117 vues, 4 s regardées en moyenne (anciennes : médiane 48 vues, 3 s) ; Instagram 91 vues, 1,2 s, 96 % de départs avant 3 s (anciennes : médiane 4 vues, maximum 112) ; YouTube 147 vues, 3 j'aime, 0 commentaire (récentes : 19, 45 et 1 019 vues) ; TikTok 407 vues, 10 j'aime, 1 commentaire. Partages Instagram et TikTok : 0.
+- **Attention TikTok** : chiffres identiques au 23 déc. pour toutes les vidéos, et le post du 23 n'apparaît pas ; Metricool n'a sans doute pas actualisé. Ne pas conclure sur TikTok.
+- **Bilan 72 h** : plus de vues que l'habitude sur Facebook et Instagram, mais presque plus de progression depuis le 24 et l'accroche ne retient pas (Instagram). Abonnés non mesurés.
+- **Priorité de la prochaine vidéo : les 2 premières secondes.** Phrase choc dite tout de suite, mouvement dès la première image, gros texte ; durée 25 à 35 s.
+- Script court « WhatsApp bloque les IA concurrentes » proposé le 23 déc. : pas encore de réponse d'Abdoul.
+- vidIQ : 10 crédits utilisés le 24 et le 25, 33 restants. Recherche concurrents à faire en priorité le 26 (avant les autres lectures).
