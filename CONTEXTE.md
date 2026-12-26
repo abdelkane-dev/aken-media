@@ -340,3 +340,9 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Priorité de la prochaine vidéo : les 2 premières secondes.** Phrase choc dite tout de suite, mouvement dès la première image, gros texte ; durée 25 à 35 s.
 - Script court « WhatsApp bloque les IA concurrentes » proposé le 23 déc. : pas encore de réponse d'Abdoul.
 - vidIQ : 10 crédits utilisés le 24 et le 25, 33 restants. Recherche concurrents à faire en priorité le 26 (avant les autres lectures).
+
+### 26 déc. : retour d'Abdoul et piste gratuite
+- « Voyager » : environ 700 vues sur TikTok (lu par Abdoul dans l'appli ; Metricool restait à 407). Note d'Abdoul : **6/10**. À améliorer : sa vraie voix, d'autres scènes, plus de réalisme.
+- **Rien de payant.** PC sans carte graphique (Intel Iris Xe) : le calcul doit se faire en ligne.
+- Piste retenue à tester : Kaggle gratuit (environ 30 h de carte graphique par semaine, 2 × T4 16 Go, numéro de téléphone à vérifier ; à confirmer sur son compte). Lèvres : LatentSync 1.5 (environ 8 Go). Corps entier depuis une photo : InfiniteTalk (Apache 2.0, mode faible mémoire), faisabilité et durée sur T4 non prouvées. Montage : ici, gratuit.
+- Le plus réaliste : de vrais plans filmés au téléphone, réutilisables, plus sa vraie voix. Ne jamais mettre ces fichiers sur le dépôt public.
