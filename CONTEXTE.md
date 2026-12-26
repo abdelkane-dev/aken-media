@@ -346,3 +346,13 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Rien de payant.** PC sans carte graphique (Intel Iris Xe) : le calcul doit se faire en ligne.
 - Piste retenue à tester : Kaggle gratuit (environ 30 h de carte graphique par semaine, 2 × T4 16 Go, numéro de téléphone à vérifier ; à confirmer sur son compte). Lèvres : LatentSync 1.5 (environ 8 Go). Corps entier depuis une photo : InfiniteTalk (Apache 2.0, mode faible mémoire), faisabilité et durée sur T4 non prouvées. Montage : ici, gratuit.
 - Le plus réaliste : de vrais plans filmés au téléphone, réutilisables, plus sa vraie voix. Ne jamais mettre ces fichiers sur le dépôt public.
+
+### Routine du 26 déc. (soir)
+- Metricool : aucune publication prévue ni échouée aujourd'hui. Prévus : 27 (18 h), 29 (10 h), 31 déc. (18 h).
+- Commentaires YouTube : aucun nouveau, aucun sans réponse. Aucune réponse publiée.
+- « Voyager » : Facebook 119 vues, Instagram 91 (stables). TikTok environ 700 selon l'appli d'Abdoul ; Metricool toujours bloqué à 407 et ne montre pas les posts des 23 et 25.
+- **Concurrents (vidIQ, francophones, moins de 60 s)** : de petits comptes percent sur TikTok avec un simple plan face caméra, voix seule. @maxwel_ia : 55 abonnés, 13 s, une opinion (« Opus 5.6 écrase Astra 6.3 »), 22,6 K vues. @lys__sama : 22 s, coup de gueule, 40,2 K. @flodel.10 : 1 K abonnés, 50 s, 96,5 K. @abdoulive91 : 41 s, assis à un bureau, 533 K (gros compte).
+- Points communs : la personne parle dès la première image ; une phrase tranchée écrite à l'écran ; décor simple ; 13 à 50 s. Attention : la recherche ne montre que des vidéos qui ont marché.
+- **À appliquer** : opinion tranchée en première phrase, texte fixe à l'écran dès l'image 1, 15 à 25 s. Accroche WhatsApp : « WhatsApp choisit ton IA à ta place. »
+- Tournage : Abdoul n'a pas de bureau (chaise, petite table, PC). Consignes et texte d'essai de 20 s donnés le 26 déc. ; décor remplaçable ici, angle de caméra non. **Essai vidéo attendu.**
+- vidIQ : +20 crédits du jour, 10 utilisés, 43 restants. Une recherche concurrents faite cette semaine.
