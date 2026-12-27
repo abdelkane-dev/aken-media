@@ -356,3 +356,12 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **À appliquer** : opinion tranchée en première phrase, texte fixe à l'écran dès l'image 1, 15 à 25 s. Accroche WhatsApp : « WhatsApp choisit ton IA à ta place. »
 - Tournage : Abdoul n'a pas de bureau (chaise, petite table, PC). Consignes et texte d'essai de 20 s donnés le 26 déc. ; décor remplaçable ici, angle de caméra non. **Essai vidéo attendu.**
 - vidIQ : +20 crédits du jour, 10 utilisés, 43 restants. Une recherche concurrents faite cette semaine.
+
+### Routine du 27 déc. (soir)
+- Metricool : post du 27 déc. 18 h (formation) publié sur les 5 destinations, sans échec. Prévus : 29 (10 h), 31 déc. (18 h).
+- Commentaires YouTube : aucun nouveau, aucun sans réponse. Aucune réponse publiée.
+- **CORRECTION TikTok** : Metricool s'est actualisé. « Voyager » = **411 vues**, 10 j'aime, 1 commentaire, et non environ 700. Le post « mots de passe » du 25 déc. est à 707 : le chiffre de 700 lu dans l'appli vient probablement de lui (à confirmer par Abdoul). Le post du 23 est à 597, celui du 27 à 115 après 2 h.
+- **« Voyager » à 5 jours** : TikTok 411 (sous la médiane de 624, mais plus de j'aime par vue : 2,4 % contre 1,1 à 1,3 % pour les posts des 23 et 25) ; Facebook 119, 4 s (au-dessus : 24 à 83) ; Instagram 91, 1,2 s, 96 % de départs avant 3 s (au-dessus en vues : 2 à 4) ; YouTube 148 (au-dessus de 19 et 52). Les vues ne montent plus.
+- Lecture : le nouveau modèle gagne sur Facebook, Instagram et YouTube, perd en vues sur TikTok. Piste la plus probable : 54 s contre 17 à 22 s, et une accroche trop lente (non prouvé). Prochaine vidéo : 15 à 25 s.
+- En attente : essai filmé de 20 s d'Abdoul.
+- vidIQ : +20 crédits du jour, 10 utilisés, 53 restants.
