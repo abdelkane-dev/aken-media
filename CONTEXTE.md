@@ -365,3 +365,15 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Lecture : le nouveau modèle gagne sur Facebook, Instagram et YouTube, perd en vues sur TikTok. Piste la plus probable : 54 s contre 17 à 22 s, et une accroche trop lente (non prouvé). Prochaine vidéo : 15 à 25 s.
 - En attente : essai filmé de 20 s d'Abdoul.
 - vidIQ : +20 crédits du jour, 10 utilisés, 53 restants.
+
+### Routines des 28, 29, 30 et 31 déc. (entrée groupée : celles du 28 au 30 ont été coupées par des redémarrages)
+- Metricool : post du 29 déc. 10 h (« Commence 2027 visible ») publié sur les 5 destinations. Rien de prévu les 28 et 30.
+- **31 déc. 18 h (« Bonne année 2027 »)** : publié sur Facebook, Instagram, TikTok et Google. **YouTube en échec** : Metricool indique une limite temporaire de 4 vidéos YouTube par mois pour les comptes gratuits. Reprogrammé sur YouTube seul le 1er janv. à 10 h (id 496796613) ; non garanti si la limite n'est pas remise à zéro. **À vérifier le 1er janv.**
+- **Nouvelle contrainte pour janvier** : compter 4 vidéos YouTube par mois via Metricool tant que la limite dure ; y réserver les meilleures.
+- Étiquette IA Facebook : Metricool affiche maintenant `facebookData.isAiGenerated`, resté à « false » sur le post du 31. À mettre à « true » dans les prochains posts (champ non documenté : vérifier la réponse).
+- Commentaire YouTube : réponse publiée le 31 déc. à @darkinside_off (vidéo « Mots de passe », commentaire du 28, retard de 3 jours). Aucun autre sans réponse.
+- « Voyager » à 9 jours : Facebook 120 vues, 4 s ; Instagram 95 vues, 1,6 s, 94 % de départs avant 3 s ; TikTok 411 (chiffres Metricool figés depuis le 27) ; YouTube 148 le 27, non relu. Les vues ne montent plus.
+- Post du 29 déc. : Facebook 9 vues, Instagram 3, très faible. TikTok pas encore visible dans Metricool.
+- WhatsApp et IA (revu le 28) : blocage des assistants IA généralistes tiers depuis le 14 déc. dans la plupart des pays ; Mali non confirmé, ne pas l'affirmer.
+- En attente d'Abdoul : essai filmé de 20 s et feu vert pour janvier (calendrier vide après le 1er janv.).
+- vidIQ : crédits du jour ajoutés le 31, 6 utilisés, environ 92 restants.
