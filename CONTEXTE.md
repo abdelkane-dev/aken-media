@@ -387,3 +387,11 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Voix retenue (31 déc.)** : n° 3 « Koffi » (ElevenLabs `US7JNDBXysgQy5N58jgS`), sérieuse, à faire parler avec le naturel de la n° 6 « Tchala » (phrases courtes, pauses, tutoiement, jamais « gag »). Ton et vitesse adaptés à chaque vidéo. Bloqué tant que l'offre ElevenLabs Starter (6 $ par mois, usage commercial) n'est pas prise par Abdoul ; repli gratuit : n° 7 « Guillaume » (vidIQ).
 - **Visage** : l'affiner à chaque vidéo (détails, peau, réalisme), à partir des images et clips existants.
 - **Réponses à Abdoul : courtes et simples, toujours.**
+
+### 31 déc. (suite) : consignes d'Abdoul sur le réalisme
+- **Voix de départ : « Guillaume » (vidIQ `Qrl71rx6Yg8RvyPYRGCQ`)**, sans rien payer. **Outils gratuits seulement**, ne plus proposer de payant.
+- **NE JAMAIS CHANGER SON VISAGE.** « Affiner » = enlever les défauts d'IA (peau, lumière, bords, dents, yeux), jamais les traits. Comparer chaque clip à l'image validée avant de montrer.
+- **Frappe au clavier** : dans Voyager, trop rapide, doigts pas humains, et on ne sait pas ce qu'il tape. Désormais : frappe lente avec pauses, doigts peu montrés, et l'écran montre CE qu'il tape, en lien avec le sujet.
+- Copier le comportement humain, même la paresse des gestes : hésiter, s'adosser, soupirer, se gratter, regarder ailleurs.
+- **MÉTHODE PERMANENTE** : à chaque remarque d'Abdoul, chercher d'abord ce qu'en disent les spécialistes et les gens sur les réseaux, l'adapter à lui, puis lui dire en court ce qui est proposé pour qu'il dise s'il aime.
+- Les étiquettes « contenu IA » des réseaux restent activées.
