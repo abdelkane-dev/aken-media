@@ -384,3 +384,6 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Plan complet, script et sources : `CALENDRIER-JANVIER-2027.md`.
 - « Bonne année » sur YouTube (1er janv.) passée en brouillon : ancien style, et le quota YouTube est réservé aux nouvelles vidéos.
 - Concurrents (30 derniers jours) : ce qui dépasse le plus la médiane = plan unique face caméra, voix seule, phrase choc à l'écran dès l'image 1, conseil ou coup de gueule. Durées TikTok relevées : 13 à 41 s (la recherche était limitée à 45 s, donc elle ne dit rien des vidéos d'une minute).
+- **Voix retenue (31 déc.)** : n° 3 « Koffi » (ElevenLabs `US7JNDBXysgQy5N58jgS`), sérieuse, à faire parler avec le naturel de la n° 6 « Tchala » (phrases courtes, pauses, tutoiement, jamais « gag »). Ton et vitesse adaptés à chaque vidéo. Bloqué tant que l'offre ElevenLabs Starter (6 $ par mois, usage commercial) n'est pas prise par Abdoul ; repli gratuit : n° 7 « Guillaume » (vidIQ).
+- **Visage** : l'affiner à chaque vidéo (détails, peau, réalisme), à partir des images et clips existants.
+- **Réponses à Abdoul : courtes et simples, toujours.**
