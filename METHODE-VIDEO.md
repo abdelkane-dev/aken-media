@@ -1,4 +1,4 @@
-# Méthode vidéo IA (31 décembre 2026)
+# Méthode vidéo IA (version 2, 31 décembre 2026)
 
 Synthèse des méthodes publiées par MiniMax (guide officiel du modèle H3), Canva (guide de production « film libre » H3 Max) et Fuser (tests réels), adaptée aux remarques d'Abdoul. À relire avant chaque génération.
 
@@ -29,7 +29,26 @@ Référence : portrait seul. 9:16, 768p, 8 s, une phrase courte.
 
 > Live-action, a medium close-up of the young man from the reference image, at eye level, seated slightly left of center on a grey woven-fabric sofa in a modern apartment living room. Keep his face, short hair, thin moustache and chin beard exactly as in the reference; black cotton hoodie, black sunglasses resting on his head. He leans forward, the cushion sinking under his weight, rests one forearm on his knee and rubs the back of his neck with the other hand, glances down, then looks into the lens and speaks quietly with small, relaxed mouth movements. Static shot, very slight handheld sway with small amplitude at slow speed. One continuous shot, no cuts. Soft overcast daylight from a large window on the left, about 45 degrees and slightly above eye level, steady; the right side of his face falls into gentle shadow and the room behind is a little darker. Matte skin with visible pores, small marks and neutral undertones. Near: a wooden coffee table edge with a half-full glass of water and a phone charger cable. Behind: a crumpled cushion, a plain light-grey painted wall with faint roller texture, a low wooden shelf with a few books, a green plant, a grey curtain, slightly out of focus. Muted colors. Sound: quiet room tone, fabric rustling, a ceiling fan, faint distant street. No music. No on-screen text.
 
+## Veille permanente (demande d'Abdoul)
+La base n'est jamais finie. À chaque session vidéo et à chaque routine : au moins une recherche neuve (YouTube, Instagram, TikTok, X, Reddit, LinkedIn, Facebook, forums moins connus), croiser deux sources avant d'en faire une règle, tester, puis noter ici ce qui a marché ou non, avec la date.
+
+## Apports des réseaux (31 déc. 2026, à tester)
+- **Image d'abord, vidéo ensuite** (plusieurs tutoriels YouTube) : fabriquer une première image réaliste, la contrôler en zoomant, corriger ses défauts, puis l'animer comme première image. Une image artificielle donne une vidéo artificielle, et un défaut de l'image devient une erreur dans la vidéo.
+- **Action déjà commencée** dès la première image ; jamais une personne qui pose.
+- **Jeu retenu** : clignements, respiration, petits transferts de poids. Un commentaire décrit l'effet « zombie » des gens trop lents ; un autre le regard vitreux des gros plans : couper avant que le regard se fige, faire bouger les yeux.
+- Peau : pores, duvet, ridules, ligne de cheveux naturelle et irrégulière. Flou de mouvement naturel.
+- Signes qui trahissent l'IA : lueur chaude partout, lieu trop propre, habits assortis, caméra parfaitement fixe, mots « cinematic » et « 8K ».
+- H3 avec simple image de référence : plusieurs utilisateurs de Reddit signalent une peau floue ou plastique, certains préfèrent partir d'une première image. Les réglages avancés (LoRA réalisme, nombre d'étapes) demandent un PC puissant et ne sont pas offerts par vidIQ.
+- Contradiction notée : un tutoriel conseille plusieurs plans ; Abdoul veut un seul cadre. La règle d'Abdoul prime.
+
+## Marche à suivre du test « salon » (remplace l'envoi direct du portrait)
+1. Image : lui dans le salon, à partir du portrait (12 crédits), action déjà en cours. Contrôler le visage face au portrait, la peau, les mains, les objets. Refaire si un défaut est visible.
+2. Vidéo : cette image comme première image, 6 s en 768p (36 crédits), consigne centrée sur le mouvement et le son, sans redécrire l'image.
+3. Voix Guillaume, ambiance, rendu caméra, contrôle, envoi.
+
 ## Sources
+- YouTube : watch?v=21nxuYusd24 (ce qui trahit un clip IA), wCxJKj9vXys (CyberJungle), siSbmD15Imc, kvf2lRSGixg, 6zeremfeank (première image et vidéo de référence)
+- Instagram : reel Decb_3AlIts (12 signes qui trahissent l'IA) ; Reddit : r/StableDiffusion 1vygmwv et 1wmtmfz (peau plastique H3)
 - MiniMax, guide officiel : huggingface.co/MiniMaxAI/MiniMax-H3 (docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md)
 - Fuser : fuser.studio/articles/minimax-h3-prompt-guide
 - Canva : guide de production vidéo du connecteur
