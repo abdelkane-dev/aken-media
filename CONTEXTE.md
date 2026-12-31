@@ -395,3 +395,8 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - Copier le comportement humain, même la paresse des gestes : hésiter, s'adosser, soupirer, se gratter, regarder ailleurs.
 - **MÉTHODE PERMANENTE** : à chaque remarque d'Abdoul, chercher d'abord ce qu'en disent les spécialistes et les gens sur les réseaux, l'adapter à lui, puis lui dire en court ce qui est proposé pour qu'il dise s'il aime.
 - Les étiquettes « contenu IA » des réseaux restent activées.
+- **Réalisme, ce que disent les guides (31 déc., surtout des blogs de vendeurs, à tester)** : la consigne de Voyager disait « types quickly », d'où les doigts trop rapides.
+  - Frappe : écrire « lent », jamais « vite » ; plans courts ; doigts loin de la caméra ou hors cadre ; couper avant la fin du geste. Repère humain : environ 52 mots par minute en moyenne, avec des pauses entre les phrases.
+  - Corps : clignements irréguliers, regard qui quitte l'objectif, épaules qui bougent, changement d'appui, pas de pose figée entre deux phrases.
+  - Visage : image de départ validée, plusieurs vraies photos nettes en référence, ne PAS redécrire son visage dans la consigne, pas de grand mouvement de tête, une seule chose changée par plan.
+- Première vidéo (5 janv.) : proposition envoyée à Abdoul, en attente de son accord. Première étape : voix Guillaume (28 crédits au plus) + 1 plan de 15 s en 768p (environ 90 crédits, prix à reconfirmer par devis).
