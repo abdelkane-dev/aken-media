@@ -1,5 +1,6 @@
 #!/bin/bash
-# Rendu "vrai téléphone" : peau moins orange, reflets adoucis, piqué réduit, grain fin.
-# Usage : rendu_telephone.sh entree.mp4 sortie.mp4 [saturation peau, défaut -0.32]
-S=${3:--0.32}
-ffmpeg -v error -y -i "$1" -vf "huesaturation=colors=r+y:saturation=$S:strength=1,eq=saturation=0.92:contrast=0.97,curves=master='0/0.025 0.5/0.49 0.85/0.80 1/0.95',gblur=sigma=0.55,noise=c0s=7:c0f=t+u:c1s=3:c1f=t:c2s=3:c2f=t,format=yuv420p" -c:v libx264 -preset medium -crf 20 -c:a copy -movflags +faststart "$2"
+# Rendu "vraie caméra" sur toute l'image : contraste local de l'IA réduit, peau moins orange,
+# hautes lumières douces, léger halo, passage en 1080 de large, grain fin de capteur.
+# Usage : rendu_telephone.sh entree.mp4 sortie.mp4 [contraste local, défaut -0.40] [grain, défaut 8]
+K=${3:--0.40}; G=${4:-8}
+ffmpeg -v error -y -i "$1" -filter_complex "[0:v]unsharp=13:13:$K:7:7:0,huesaturation=colors=r+y:saturation=-0.32:strength=1,eq=saturation=0.92,curves=master='0/0.02 0.5/0.49 0.85/0.81 1/0.95',split[a][b];[b]gblur=sigma=12,curves=master='0/0 0.7/0 1/0.35'[h];[a][h]blend=all_mode=screen:all_opacity=0.35,scale=1080:-2:flags=lanczos,noise=c0s=$G:c0f=t:c1s=2:c1f=t:c2s=2:c2f=t,gblur=sigma=0.45,format=yuv420p[v]" -map "[v]" -map 0:a? -c:v libx264 -preset veryfast -crf 19 -c:a copy -movflags +faststart "$2"
