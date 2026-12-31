@@ -377,3 +377,10 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - WhatsApp et IA (revu le 28) : blocage des assistants IA généralistes tiers depuis le 14 déc. dans la plupart des pays ; Mali non confirmé, ne pas l'affirmer.
 - En attente d'Abdoul : essai filmé de 20 s et feu vert pour janvier (calendrier vide après le 1er janv.).
 - vidIQ : crédits du jour ajoutés le 31, 6 utilisés, environ 92 restants.
+
+### 31 déc. (nuit) : feu vert d'Abdoul pour janvier
+- **Nouvelles règles, elles priment** : toutes les vidéos dans le style « Voyager », lui à l'écran avec son PC ; **durée environ 1 minute** (annule les « 15 à 25 s ») ; plus de vidéos de chat ni de texte animé ; viser vues et interactions ; étudier les concurrents et progresser à chaque vidéo.
+- **Voix** : la voix clonée ne lui convient plus. Il écoute des échantillons et choisit UNE voix d'homme, gardée pour toutes les vidéos jusqu'à ce qu'il puisse mettre la sienne. Ne monter aucune vidéo avant son choix.
+- Plan complet, script et sources : `CALENDRIER-JANVIER-2027.md`.
+- « Bonne année » sur YouTube (1er janv.) passée en brouillon : ancien style, et le quota YouTube est réservé aux nouvelles vidéos.
+- Concurrents (30 derniers jours) : ce qui dépasse le plus la médiane = plan unique face caméra, voix seule, phrase choc à l'écran dès l'image 1, conseil ou coup de gueule. Durées TikTok relevées : 13 à 41 s (la recherche était limitée à 45 s, donc elle ne dit rien des vidéos d'une minute).
