@@ -400,3 +400,8 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
   - Corps : clignements irréguliers, regard qui quitte l'objectif, épaules qui bougent, changement d'appui, pas de pose figée entre deux phrases.
   - Visage : image de départ validée, plusieurs vraies photos nettes en référence, ne PAS redécrire son visage dans la consigne, pas de grand mouvement de tête, une seule chose changée par plan.
 - Première vidéo (5 janv.) : proposition envoyée à Abdoul, en attente de son accord. Première étape : voix Guillaume (28 crédits au plus) + 1 plan de 15 s en 768p (environ 90 crédits, prix à reconfirmer par devis).
+
+### 31 déc. (fin) : autonomie et variété
+- **Publication** : Abdoul autorise à créer ET publier les vidéos de janvier au fur et à mesure, sans attendre son ordre (« tu as déjà tous les accès »). Gratuit seulement ; règles de fond inchangées (faits vérifiés, étiquettes IA, projets sensibles jamais cités).
+- **Chaque vidéo a son style, son histoire, son lieu.** Pas toujours le bureau, pas toujours le PC, jamais les mêmes gestes. La frappe au clavier est facultative. Varier les angles dans la même pièce ; la personne doit être fondue dans le décor (même lumière, ombres, contact avec les objets).
+- **Thèmes** : les choisir soi-même en étudiant les concurrents. Reprendre l'idée et le format qui marchent, en mieux ; jamais leurs images, leur voix ni leur texte mot pour mot.
