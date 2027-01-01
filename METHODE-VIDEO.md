@@ -46,6 +46,14 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 2. Vidéo : cette image comme première image, 6 s en 768p (36 crédits), consigne centrée sur le mouvement et le son, sans redécrire l'image.
 3. Voix Guillaume, ambiance, rendu caméra, contrôle, envoi.
 
+## Retours d'Abdoul, suite (1er janv. 2027) : 80 %, puis visage perdu
+- 80 % sur l'image du salon refaite depuis ses vraies photos (Canva).
+- Il veut : caméra moins proche, lui fondu dans le décor, gestes humains et lents en travaillant ; visage légèrement affiné ; lunettes seulement quand elles vont avec la scène.
+- Tête raide face caméra sur un corps penché = posture bizarre. Canapé profond = il paraît plus gros : préférer une chaise ou une table, dos droit détendu.
+- **Échec** : la correction de posture par l'image vidIQ (gpt_image_2_6) a changé son visage (« c'est plus moi »). Clip de 36 crédits lancé dessus, refusé et jamais montré comme bon.
+- **Règle** : ne jamais animer une image qu'il n'a pas validée. Montrer, attendre son oui, puis animer.
+- Canva gratuit : environ 5 images puis la limite bloque (erreur « jobId » manquant).
+
 ## Retour d'Abdoul sur le salon (1er janv. 2027) : « reprends tout »
 - Air bizarre, sourcils et barbe « dessinés à la main et collés ». Causes trouvées : photo de départ déjà retouchée par une IA, consigne « sourcils levés » (front plissé), cadrage selfie qui déforme.
 - **Ne plus jamais repartir de l'ancien portrait.** Partir de ses vraies photos : la photo au t-shirt jaune d'abord (visage), celle de nuit ensuite (cheveux, poils). Donner une seule photo principale et demander de la modifier garde mieux le visage que mélanger quatre photos.
