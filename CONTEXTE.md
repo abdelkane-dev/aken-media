@@ -430,3 +430,8 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 
 ## 1er janvier 2027 : test « salon »
 Fait et envoyé à Abdoul, en attente de son avis, rien de publié. Méthode et défauts restants : `METHODE-VIDEO.md`.
+
+## Point du 1er janvier 2027
+- Scène de référence pour les vidéos avec personnage : développeur au bureau (image validée par lui : « tout est bon » sauf lèvres, affinées ensuite). Essai animé de 4 s envoyé, NON publié, en attente de son avis.
+- Règles détaillées : `METHODE-VIDEO.md`. Calendrier : `CALENDRIER-JANVIER-2027.md`. Prochaine vidéo prévue : 5 janvier.
+- Crédits vidIQ : 3 restants le 1er janvier (+20 par jour à réclamer, remise à zéro le 1er février). Génération d'images Canva en panne.

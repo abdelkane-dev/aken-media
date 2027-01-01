@@ -116,3 +116,9 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - Finition locale gratuite (`outils/studio2/finition_bureau.py`) : tête -7 %, peau moins orange sur visage, cou, bras et mains ensemble.
 - Canva (image gratuite) toujours en panne ce jour.
 - **La bouche change selon la situation** (« les lèvres changent de forme en fonction des circonstances ») : ne pas recopier la même bouche fermée partout. Scène où il va parler : lèvres légèrement entrouvertes, mâchoire un peu descendue (`outils/studio2/bouche_entrouverte.py`). Écoute : fermée et souple. Surprise : plus ouverte. Sourire : on voit les dents.
+- **Lèvres : moins pulpeuses mais RELÂCHÉES, jamais serrées** (« tu as l'air de vouloir serrer les lèvres, c'est pas naturel »). Image de départ : bouche fermée souple, lèvres affinées d'environ 15 %, rose atténué (`outils/studio2/levres_naturelles.py`).
+
+## Essai bureau animé (1er janvier) : ce qui marche
+- MiniMax H3, 768p, 5 s, image de départ validée : visage, dégradé et gestes stables du début à la fin. Regard vers l'ordinateur, puis vers la caméra, puis main ouverte : très naturel.
+- Défaut : l'IA ajoute un sourire bouche fermée dans les silences. À l'avenir : demander un visage sérieux et inquiet (pas « calme, sincère »), une phrase sans virgule longue, et couper les silences au montage.
+- Coût réel : 30 (vidéo) + 2 (voix Guillaume) + 1 (transcription).
