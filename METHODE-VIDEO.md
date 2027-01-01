@@ -48,7 +48,10 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 
 ## RÈGLE : son vrai visage, jamais redessiné (1er janv. 2027)
 - Tout générateur d'image refait son squelette (mâchoire carrée, visage allongé), même avec ses vraies photos en référence. Refusé : « mon image à l'identique au millimètre près ».
-- Méthode retenue : détourer sa VRAIE photo et ne changer que le décor (`outils/studio2/vrai_visage_decor.py`). Aucun pixel du visage modifié, sa lumière conservée, 0 crédit.
+- Refusé aussi : coller sa photo découpée sur un autre décor. Angle, distance et lumière différents = « ils n'appartiennent pas au même monde ».
+- Méthode retenue (`outils/studio2/vrai_visage_scene.py`) : 1) scène complète cohérente générée avec un corps vu de face ; 2) son VRAI visage posé dessus (sourcils, yeux, nez, bouche, barbe, mâchoire), même angle, échelle uniforme, aucune déformation ; 3) peau de la scène ramenée à sa vraie couleur, lumière de la fenêtre, ombre sous la mâchoire, grain commun ; 4) comparaison côte à côte avec la vraie photo.
+- Règle des monteurs : l'angle et la direction de lumière ne se corrigent pas après coup, il faut les choisir justes dès le départ. Sources : photoshoponline.tv/guides/photo-compositing-guide, removebg.ltd/blog/how-to-make-cutouts-look-realistic.
+- Cheveux : ligne de front nette mais naturelle, pas parfaitement droite.
 - Son visage est plutôt rond, mâchoire douce, regard calme. Ne rien affiner ni embellir.
 - Risque restant : l'animation par IA peut encore déformer. Comparer plusieurs images de la vidéo à la vraie photo avant de la montrer.
 
