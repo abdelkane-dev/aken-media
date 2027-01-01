@@ -65,6 +65,8 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - Contour des cheveux : boucher seulement les petits trous, en suivant sa ligne existante. Ne jamais redessiner la coupe (« une coupe bizarre »).
 - Taille de la tête : un visage repris d'un selfie est trop gros pour un corps vu à 2,5 m ; réduire d'environ 8 % en déformant aussi le mur autour, sans découpe.
 - Peau : mesurer la couleur des mains et y ramener visage et cou ; côté fenêtre plus clair, côté pièce plus sombre.
+- Bouche : il ne fait JAMAIS de demi-sourire bouche fermée. Au repos elle est neutre et droite ; quand il sourit, il montre les dents. L'IA étire sa bouche d'environ 20 % : reprendre la vraie (photo t-shirt noir), largeur environ 0,7 fois l'écart des yeux.
+- Symétrie : mesurer gauche et droite (tempes, sourcils, mâchoire) et équilibrer ; fermer une tempe oblige à vérifier l'autre.
 - Ne pas déformer sa bouche, ses sourcils ni ses yeux par retouche (« c'est plus moche que mon vrai visage »). Teint : décalage uniforme seulement, sans aplatir le relief. L'expression changera dans la vidéo, par le mouvement.
 - Quand il dit « 90 % bon », ne changer que le point cité.
 
