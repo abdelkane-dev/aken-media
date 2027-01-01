@@ -56,6 +56,12 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - Son visage est plutôt rond, mâchoire douce, regard calme. Ne rien affiner ni embellir.
 - Risque restant : l'animation par IA peut encore déformer. Comparer plusieurs images de la vidéo à la vraie photo avant de la montrer.
 
+### Étape qui enlève vraiment le « copié-collé » (1er janv. 2027)
+- Son retour : côtés du visage différents, lèvres vers le bas, visage sans rapport avec la posture. « Tout s'adapte en fonction de la position que je prends, de mon état d'esprit. »
+- Le visage posé (étape précédente) sert de MODÈLE, pas d'image finale. Redessiner ensuite tête + cou dans la scène avec 4 références : la scène, sa photo de jour, une vraie image de son sourire, une vraie image de sa tête tournée (tirées de sa vidéo).
+- Décrire la posture, l'état d'esprit et l'expression ensemble. Coins de la bouche à l'horizontale ou relevés.
+- Puis retouche locale : teinte vers sa vraie peau, joues mesurées contre la photo (correction de 4 % environ), comparaison photo / image / vrai sourire.
+
 ## Ses vrais gestes (vidéo de 20 s envoyée le 1er janv. 2027, gardée hors dépôt)
 - Index levé près du visage pour appuyer une idée, puis main ouverte.
 - Le regard part sur le côté quand il réfléchit, puis revient à la caméra.
