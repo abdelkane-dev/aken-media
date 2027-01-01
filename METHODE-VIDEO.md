@@ -62,10 +62,10 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - Nouvelle posture = reprendre cette tête ENTIÈRE (cheveux compris) sur un corps généré dans le MÊME salon, même lumière. Une seule transformation pour toute la tête (taille, rotation pour remettre les yeux à l'horizontale), cheveux fondus en assombrissant le mur, cou d'origine gardé et recoloré, ombre sous le menton, grain commun.
 - **Ne jamais l'embellir** (« je suis un humain normal, pas James Bond ») : pas de critères de beauté, pas de mâchoire dessinée, de peau lisse, de regard perçant ni de lèvres roses. Vrais traits vus sur ses photos : paupières un peu lourdes, yeux très foncés, sourcils épais et un peu irréguliers, moustache clairsemée, petites marques de peau, lèvres brun-rosé, contour des cheveux irrégulier.
 - **Modèles autorisés : ses deux vraies photos seulement (t-shirt noir de jour, t-shirt jaune).** La photo en toge de diplômé est une image IA : ce n'est pas lui, ne jamais s'en servir.
-- Contour des cheveux : remplir les creux des tempes (il ne veut pas les voir), avec ses propres cheveux et un bord irrégulier.
+- Contour des cheveux : boucher seulement les petits trous, en suivant sa ligne existante. Ne jamais redessiner la coupe (« une coupe bizarre »).
 - Taille de la tête : un visage repris d'un selfie est trop gros pour un corps vu à 2,5 m ; réduire d'environ 8 % en déformant aussi le mur autour, sans découpe.
 - Peau : mesurer la couleur des mains et y ramener visage et cou ; côté fenêtre plus clair, côté pièce plus sombre.
-- Ne jamais recopier la bouche ou l'expression d'une photo : elle allait avec la posture de cette photo.
+- Ne pas déformer sa bouche, ses sourcils ni ses yeux par retouche (« c'est plus moche que mon vrai visage »). Teint : décalage uniforme seulement, sans aplatir le relief. L'expression changera dans la vidéo, par le mouvement.
 - Quand il dit « 90 % bon », ne changer que le point cité.
 
 ## Ses vrais gestes (vidéo de 20 s envoyée le 1er janv. 2027, gardée hors dépôt)
