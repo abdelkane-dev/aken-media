@@ -46,6 +46,14 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 2. Vidéo : cette image comme première image, 6 s en 768p (36 crédits), consigne centrée sur le mouvement et le son, sans redécrire l'image.
 3. Voix Guillaume, ambiance, rendu caméra, contrôle, envoi.
 
+## Retour d'Abdoul sur le salon (1er janv. 2027) : « reprends tout »
+- Air bizarre, sourcils et barbe « dessinés à la main et collés ». Causes trouvées : photo de départ déjà retouchée par une IA, consigne « sourcils levés » (front plissé), cadrage selfie qui déforme.
+- **Ne plus jamais repartir de l'ancien portrait.** Partir de ses vraies photos : la photo au t-shirt jaune d'abord (visage), celle de nuit ensuite (cheveux, poils). Donner une seule photo principale et demander de la modifier garde mieux le visage que mélanger quatre photos.
+- **Lunettes : plus obligatoires**, sans lunettes par défaut.
+- Poils : demander des poils fins séparés, clairsemés, peau visible entre eux, aucun contour. Expression : front lisse, sourcils au repos.
+- Cadrage : caméra posée à hauteur des yeux, bras baissés, plus de selfie à bout de bras. Rideau fermé.
+- Toujours comparer l'image à deux vraies photos, en gros plan, avant d'animer.
+
 ## Résultat du test « salon » (1er janv. 2027)
 - **Ce qui a marché** : modifier sa vraie photo en ne changeant que le lieu (Canva, génération d'image gratuite), puis animer cette image (vidIQ H3, 768p, 6 s, 36 crédits). Visage gardé, lumière douce de côté, couleurs sobres. Saturation moyenne 16,8 % brute (38 % dans l'ancien essai), 1 % de pixels très saturés (17 % avant).
 - **Rendu caméra à alléger** sur une image déjà sobre, sinon la peau devient grise : `rendu_telephone.sh entrée sortie -0.20 7 0.95 -0.18`.
