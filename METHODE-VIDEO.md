@@ -115,3 +115,4 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - Coupe demandée : dégradé bas et doux, deux semaines de repousse, tempes pleines des deux côtés, pattes fondues dans la barbe.
 - Finition locale gratuite (`outils/studio2/finition_bureau.py`) : tête -7 %, peau moins orange sur visage, cou, bras et mains ensemble.
 - Canva (image gratuite) toujours en panne ce jour.
+- **La bouche change selon la situation** (« les lèvres changent de forme en fonction des circonstances ») : ne pas recopier la même bouche fermée partout. Scène où il va parler : lèvres légèrement entrouvertes, mâchoire un peu descendue (`outils/studio2/bouche_entrouverte.py`). Écoute : fermée et souple. Surprise : plus ouverte. Sourire : on voit les dents.
