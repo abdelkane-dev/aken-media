@@ -108,3 +108,10 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - MiniMax, guide officiel : huggingface.co/MiniMaxAI/MiniMax-H3 (docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md)
 - Fuser : fuser.studio/articles/minimax-h3-prompt-guide
 - Canva : guide de production vidéo du connecteur
+
+## Scène développeur au bureau (1er janvier)
+- Quand la tête « se fait trop remarquer », ne plus retoucher l'ancienne image : régénérer toute la scène d'un coup (corps, lumière, décor) avec 3 références : photo t-shirt jaune, photo t-shirt noir, dernier portrait corrigé. 12 crédits.
+- Pose : assis de trois quarts au bureau, main sur le clavier, tête tournée vers la caméra, cadrage à 2 m, hauteur des yeux.
+- Coupe demandée : dégradé bas et doux, deux semaines de repousse, tempes pleines des deux côtés, pattes fondues dans la barbe.
+- Finition locale gratuite (`outils/studio2/finition_bureau.py`) : tête -7 %, peau moins orange sur visage, cou, bras et mains ensemble.
+- Canva (image gratuite) toujours en panne ce jour.
