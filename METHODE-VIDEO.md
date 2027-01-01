@@ -46,6 +46,13 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 2. Vidéo : cette image comme première image, 6 s en 768p (36 crédits), consigne centrée sur le mouvement et le son, sans redécrire l'image.
 3. Voix Guillaume, ambiance, rendu caméra, contrôle, envoi.
 
+## Ses vrais gestes (vidéo de 20 s envoyée le 1er janv. 2027, gardée hors dépôt)
+- Index levé près du visage pour appuyer une idée, puis main ouverte.
+- Le regard part sur le côté quand il réfléchit, puis revient à la caméra.
+- Sourire large et franc entre deux phrases, lèvres pincées quand il hésite.
+- La tête s'incline un peu, les épaules restent basses. À reprendre dans les consignes d'animation.
+- Vidéo trop sombre pour servir d'image de départ : visage pris sur ses photos de jour.
+
 ## Retours d'Abdoul, suite (1er janv. 2027) : 80 %, puis visage perdu
 - 80 % sur l'image du salon refaite depuis ses vraies photos (Canva).
 - Il veut : caméra moins proche, lui fondu dans le décor, gestes humains et lents en travaillant ; visage légèrement affiné ; lunettes seulement quand elles vont avec la scène.
