@@ -134,3 +134,10 @@ Contrôle obligatoire avant d'envoyer une image ou une vidéo :
 
 ### Prompt « Scène logique » (image)
 One realistic vertical smartphone photo of the exact man in the references (same face, not beautified). Developer alone at his desk, sitting squarely facing it, chest parallel to the desk edge; the open black laptop is directly in front of his chest, screen facing HIM, both hands on the keyboard. The camera is a phone standing on the far side of the desk, slightly left of the laptop, at his eye level, 1.8 m away: we see the plain BACK of the laptop lid at the bottom of the frame and he raises his eyes above it to the camera. No other screen anywhere. Ordinary slightly stocky build, NOT muscular: sloping normal shoulders, soft arms, flat relaxed chest, loose black hoodie with natural folds; head in normal proportion. Serious, concerned expression, no smile, cheeks relaxed, brows level, lips of medium thickness, loose, barely apart, neither pressed nor pouting. Short afro, soft low taper fade, two weeks of regrowth, both temples full. Grey wall parallel to the desk, one wooden shelf with upright books and a plant, mug near his right hand, closed notebook beside the laptop. Window with light curtain on the left, all shadows fall to the right. Same skin tone on face, neck, hands. True skin texture, slight grain, no text, no logo.
+
+### Veille du 1er janvier : éviter le sourire bizarre (surtout des blogs de vendeurs, à tester)
+- L'expression se fixe d'abord dans l'IMAGE de départ : visage sérieux dès l'image 1, puis animer (invideo.io).
+- UNE seule expression et un seul geste par plan ; consigne courte, 3 à 5 points (fal.ai guide Kling Avatar, hailuoai.video, domoai.app).
+- Les interdictions seules (« pas de sourire ») sont peu fiables : décrire ce qu'on VEUT voir, par exemple « regard fixe et inquiet, joues au repos » (hackernoon.com, artlist.io).
+- Quand l'outil part d'un son, c'est surtout la voix qui commande l'expression : voix plate = visage plat (aide HeyGen). Écrire une phrase qui porte l'émotion.
+- Ne pas laisser de long silence dans le plan : c'est là que notre essai a souri.

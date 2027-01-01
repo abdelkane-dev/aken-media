@@ -435,3 +435,9 @@ Fait et envoyé à Abdoul, en attente de son avis, rien de publié. Méthode et 
 - Scène de référence pour les vidéos avec personnage : développeur au bureau (image validée par lui : « tout est bon » sauf lèvres, affinées ensuite). Essai animé de 4 s envoyé, NON publié, en attente de son avis.
 - Règles détaillées : `METHODE-VIDEO.md`. Calendrier : `CALENDRIER-JANVIER-2027.md`. Prochaine vidéo prévue : 5 janvier.
 - Crédits vidIQ : 3 restants le 1er janvier (+20 par jour à réclamer, remise à zéro le 1er février). Génération d'images Canva en panne.
+
+### Routine du 1er janv. 2027
+- Metricool : « Bonne année » du 31 déc. publiée sur Facebook, Instagram, TikTok et Google ; échec YouTube (limite gratuite de 4 par mois), volontairement non reprogrammée (ancien style, quota gardé pour les nouvelles vidéos). Rien de programmé du 2 au 5 janv.
+- Vues du 25 au 31 déc. (4 vidéos, ancien style) : TikTok 584 à 708 ; Instagram 3 à 6 ; Facebook 9 à 74. « Bonne année » (environ 26 h) : TikTok 669, Facebook 46, Instagram 3. Instagram : 60 à 80 % partent avant 3 s (très peu de vues, chiffre fragile).
+- Commentaires YouTube NON vérifiés : 5 crédits nécessaires, 3 restants. Concurrents : non faits, même raison.
+- Vidéo du 5 janv. : 10 secondes et texte validés par Abdoul. Il veut voir l'image corrigée d'abord ; génération prévue le 2 janv. à 00 h 06 (retour des crédits). Aucune animation ni publication sans son oui sur l'image.

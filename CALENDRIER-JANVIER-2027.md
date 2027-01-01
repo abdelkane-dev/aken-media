@@ -38,5 +38,5 @@ Voyager perdait 94 % des spectateurs Instagram avant 3 s : l'accroche est la pri
 
 ## Décision du 1er janvier : vidéo du 5 janvier en 10 secondes
 Validé par lui : environ 10 secondes au lieu d'une minute (crédits limités). L'image d'abord, puis l'animation seulement après son oui.
-Texte proposé (25 mots, à valider) : « Ta mère t'appelle, elle pleure, elle veut de l'argent. Sauf que c'est une IA. Raccroche, et rappelle-la toi-même. Toi, tu aurais envoyé ? »
+Texte VALIDÉ par lui le 1er janvier : « Ta mère t'appelle, elle pleure, elle veut de l'argent. Sauf que c'est une IA. Raccroche, et rappelle-la toi-même. Toi, tu aurais envoyé ? »
 Jeu : visage sérieux, aucun sourire ; regard sur le PC, puis caméra ; index levé sur « Raccroche » ; petite avancée de la tête sur la question.
