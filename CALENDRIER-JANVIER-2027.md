@@ -35,3 +35,8 @@ Voyager perdait 94 % des spectateurs Instagram avant 3 s : l'accroche est la pri
 - Voix : échantillons envoyés à Abdoul le 31 déc. ; il en choisit UNE, gardée pour toutes les vidéos jusqu'à sa vraie voix.
 - Voix africaines (ElevenLabs) : l'offre gratuite interdit l'usage commercial et exige une mention ; crédits épuisés le 31 déc. Voix françaises Guillaume et Nicolas : utilisables avec les crédits vidIQ. vidIQ remplace sans prévenir une voix inconnue par « Brian » (14 crédits perdus au test).
 - Images : vidIQ MiniMax H3, 90 crédits les 15 s en 768p quand il parle à l'écran ; voix environ 28 crédits la minute. Budget de janvier estimé : 73 restants + 150 le 1er janv. + 20 par jour, soit 6 à 7 vidéos ; Canva (quota mensuel remis à zéro le 1er janv.) en complément. Les crédits du jour servent désormais d'abord aux vidéos.
+
+## Décision du 1er janvier : vidéo du 5 janvier en 10 secondes
+Validé par lui : environ 10 secondes au lieu d'une minute (crédits limités). L'image d'abord, puis l'animation seulement après son oui.
+Texte proposé (25 mots, à valider) : « Ta mère t'appelle, elle pleure, elle veut de l'argent. Sauf que c'est une IA. Raccroche, et rappelle-la toi-même. Toi, tu aurais envoyé ? »
+Jeu : visage sérieux, aucun sourire ; regard sur le PC, puis caméra ; index levé sur « Raccroche » ; petite avancée de la tête sur la question.
