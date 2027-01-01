@@ -46,6 +46,12 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 2. Vidéo : cette image comme première image, 6 s en 768p (36 crédits), consigne centrée sur le mouvement et le son, sans redécrire l'image.
 3. Voix Guillaume, ambiance, rendu caméra, contrôle, envoi.
 
+## RÈGLE : son vrai visage, jamais redessiné (1er janv. 2027)
+- Tout générateur d'image refait son squelette (mâchoire carrée, visage allongé), même avec ses vraies photos en référence. Refusé : « mon image à l'identique au millimètre près ».
+- Méthode retenue : détourer sa VRAIE photo et ne changer que le décor (`outils/studio2/vrai_visage_decor.py`). Aucun pixel du visage modifié, sa lumière conservée, 0 crédit.
+- Son visage est plutôt rond, mâchoire douce, regard calme. Ne rien affiner ni embellir.
+- Risque restant : l'animation par IA peut encore déformer. Comparer plusieurs images de la vidéo à la vraie photo avant de la montrer.
+
 ## Ses vrais gestes (vidéo de 20 s envoyée le 1er janv. 2027, gardée hors dépôt)
 - Index levé près du visage pour appuyer une idée, puis main ouverte.
 - Le regard part sur le côté quand il réfléchit, puis revient à la caméra.
