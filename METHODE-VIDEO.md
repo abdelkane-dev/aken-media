@@ -56,11 +56,11 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - Son visage est plutôt rond, mâchoire douce, regard calme. Ne rien affiner ni embellir.
 - Risque restant : l'animation par IA peut encore déformer. Comparer plusieurs images de la vidéo à la vraie photo avant de la montrer.
 
-### Étape qui enlève vraiment le « copié-collé » (1er janv. 2027)
-- Son retour : côtés du visage différents, lèvres vers le bas, visage sans rapport avec la posture. « Tout s'adapte en fonction de la position que je prends, de mon état d'esprit. »
-- Le visage posé (étape précédente) sert de MODÈLE, pas d'image finale. Redessiner ensuite tête + cou dans la scène avec 4 références : la scène, sa photo de jour, une vraie image de son sourire, une vraie image de sa tête tournée (tirées de sa vidéo).
-- Décrire la posture, l'état d'esprit et l'expression ensemble. Coins de la bouche à l'horizontale ou relevés.
-- Puis retouche locale : teinte vers sa vraie peau, joues mesurées contre la photo (correction de 4 % environ), comparaison photo / image / vrai sourire.
+### Visage de référence (1er janv. 2027)
+- Refusé : redessiner sa tête par IA à partir de sa vidéo de nuit (« cette tête bizarre de moi quand il faisait nuit »). Ne plus utiliser cette vidéo comme modèle de visage, seulement pour ses gestes.
+- **Référence : la tête de l'image du canapé au visage affiné** (« 90 % bon »), joues affinées d'environ 3 %. Ne pas la faire redessiner.
+- Nouvelle posture = reprendre cette tête ENTIÈRE (cheveux compris) sur un corps généré dans le MÊME salon, même lumière. Une seule transformation pour toute la tête (taille, rotation pour remettre les yeux à l'horizontale), cheveux fondus en assombrissant le mur, cou d'origine gardé et recoloré, ombre sous le menton, grain commun.
+- Quand il dit « 90 % bon », ne changer que le point cité.
 
 ## Ses vrais gestes (vidéo de 20 s envoyée le 1er janv. 2027, gardée hors dépôt)
 - Index levé près du visage pour appuyer une idée, puis main ouverte.
