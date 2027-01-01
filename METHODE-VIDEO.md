@@ -61,6 +61,7 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - **Référence : la tête de l'image du canapé au visage affiné** (« 90 % bon »), joues affinées d'environ 3 %. Ne pas la faire redessiner.
 - Nouvelle posture = reprendre cette tête ENTIÈRE (cheveux compris) sur un corps généré dans le MÊME salon, même lumière. Une seule transformation pour toute la tête (taille, rotation pour remettre les yeux à l'horizontale), cheveux fondus en assombrissant le mur, cou d'origine gardé et recoloré, ombre sous le menton, grain commun.
 - **Ne jamais l'embellir** (« je suis un humain normal, pas James Bond ») : pas de critères de beauté, pas de mâchoire dessinée, de peau lisse, de regard perçant ni de lèvres roses. Vrais traits vus sur ses photos : paupières un peu lourdes, yeux très foncés, sourcils épais et un peu irréguliers, moustache clairsemée, petites marques de peau, lèvres brun-rosé, contour des cheveux irrégulier.
+- **Modèles autorisés : ses deux vraies photos seulement (t-shirt noir de jour, t-shirt jaune).** La photo en toge de diplômé est une image IA : ce n'est pas lui, ne jamais s'en servir.
 - Quand il dit « 90 % bon », ne changer que le point cité.
 
 ## Ses vrais gestes (vidéo de 20 s envoyée le 1er janv. 2027, gardée hors dépôt)
