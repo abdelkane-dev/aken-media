@@ -122,3 +122,15 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 - MiniMax H3, 768p, 5 s, image de départ validée : visage, dégradé et gestes stables du début à la fin. Regard vers l'ordinateur, puis vers la caméra, puis main ouverte : très naturel.
 - Défaut : l'IA ajoute un sourire bouche fermée dans les silences. À l'avenir : demander un visage sérieux et inquiet (pas « calme, sincère »), une phrase sans virgule longue, et couper les silences au montage.
 - Coût réel : 30 (vidéo) + 2 (voix Guillaume) + 1 (transcription).
+
+## Retour sur l'essai bureau : « pas mal », mais la LOGIQUE doit être partout
+Contrôle obligatoire avant d'envoyer une image ou une vidéo :
+1. **Objet utilisé = objet devant lui.** PC centré face à son torse, écran tourné vers lui, clavier sous ses mains. Jamais de PC tourné « comme si tu montrais ton écran à quelqu'un ».
+2. **Un seul écran** ; rien derrière lui qu'il ne pourrait pas utiliser. Meubles parallèles au mur, objets à portée de main, une seule source de lumière.
+3. **Corps normal** : corpulent, pas bodybuilder. Épaules tombantes, bras souples, sweat ample.
+4. **L'expression suit les mots.** Arnaque, danger, perte = visage sérieux, aucun sourire. Écrire « no smile at any moment » dans la consigne d'animation ; ne plus écrire « calme, sincère » seul (l'IA sourit).
+5. **Son vrai sourire** (rare, seulement si la phrase est drôle) : toutes les dents visibles, joues plates, yeux presque immobiles, bref. Jamais de joues gonflées ni de sourire fermé qui dure.
+6. **Ses gestes sérieux** : paupières basses, index levé près du visage, regard qui part de côté puis revient, sourcils qui se lèvent d'un coup sur un mot, petite avancée de la tête.
+
+### Prompt « Scène logique » (image)
+One realistic vertical smartphone photo of the exact man in the references (same face, not beautified). Developer alone at his desk, sitting squarely facing it, chest parallel to the desk edge; the open black laptop is directly in front of his chest, screen facing HIM, both hands on the keyboard. The camera is a phone standing on the far side of the desk, slightly left of the laptop, at his eye level, 1.8 m away: we see the plain BACK of the laptop lid at the bottom of the frame and he raises his eyes above it to the camera. No other screen anywhere. Ordinary slightly stocky build, NOT muscular: sloping normal shoulders, soft arms, flat relaxed chest, loose black hoodie with natural folds; head in normal proportion. Serious, concerned expression, no smile, cheeks relaxed, brows level, lips of medium thickness, loose, barely apart, neither pressed nor pouting. Short afro, soft low taper fade, two weeks of regrowth, both temples full. Grey wall parallel to the desk, one wooden shelf with upright books and a plant, mug near his right hand, closed notebook beside the laptop. Window with light curtain on the left, all shadows fall to the right. Same skin tone on face, neck, hands. True skin texture, slight grain, no text, no logo.
