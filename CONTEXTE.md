@@ -427,3 +427,6 @@ Méthode retenue (celle de la vidéo) : comparer **son compte vs les concurrents
 - **Décors validés par Abdoul (31 déc.)** : salon, chambre, atelier de travail, bureau (sa zone de confort). Dehors : seulement de beaux endroits (café soigné, terrasse, hôtel, immeuble moderne, rue propre). Changer de décor d’une vidéo à l’autre, jamais dans une même vidéo. L'image corrigée lui plaît (« beaucoup mieux »).
   - ANNULÉ : le découpage du 5 janv. en quatre lieux. Règle : une vidéo = un seul décor et un seul cadre. Voir `METHODE-VIDEO.md` (à lire avant chaque génération).
   - Vidéo du 5 janv. : tout dans le salon moderne.
+
+## 1er janvier 2027 : test « salon »
+Fait et envoyé à Abdoul, en attente de son avis, rien de publié. Méthode et défauts restants : `METHODE-VIDEO.md`.

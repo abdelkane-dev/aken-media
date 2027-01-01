@@ -46,6 +46,15 @@ La base n'est jamais finie. À chaque session vidéo et à chaque routine : au m
 2. Vidéo : cette image comme première image, 6 s en 768p (36 crédits), consigne centrée sur le mouvement et le son, sans redécrire l'image.
 3. Voix Guillaume, ambiance, rendu caméra, contrôle, envoi.
 
+## Résultat du test « salon » (1er janv. 2027)
+- **Ce qui a marché** : modifier sa vraie photo en ne changeant que le lieu (Canva, génération d'image gratuite), puis animer cette image (vidIQ H3, 768p, 6 s, 36 crédits). Visage gardé, lumière douce de côté, couleurs sobres. Saturation moyenne 16,8 % brute (38 % dans l'ancien essai), 1 % de pixels très saturés (17 % avant).
+- **Rendu caméra à alléger** sur une image déjà sobre, sinon la peau devient grise : `rendu_telephone.sh entrée sortie -0.20 7 0.95 -0.18`.
+- Silence au milieu : accéléré 1,5 fois pendant que la bouche est fermée, sans coupe visible.
+- **À corriger** : dents encore un peu trop blanches, avec un petit vide sur une image ; légère teinte verte dans les blancs ; vue brumeuse par la fenêtre, pas très Bamako (préférer un rideau fermé ou une fenêtre surexposée).
+- Technique : le téléchargement des exports Canva est bloqué ici ; passer le lien d'export à `vidiq_upload_image`.
+- Budget : 6 crédits par seconde à l'écran, soit 360 pour 1 minute, alors que le mois en donne 150 + 20 par jour réclamé.
+- Veille du jour (X, Reddit) : décrire les gestes secs dans le temps, clignements irréguliers, petite respiration avant de parler, cadre tenu à bout de bras ; corriger l'image avant de refaire une vidéo.
+
 ## Sources
 - YouTube : watch?v=21nxuYusd24 (ce qui trahit un clip IA), wCxJKj9vXys (CyberJungle), siSbmD15Imc, kvf2lRSGixg, 6zeremfeank (première image et vidéo de référence)
 - Instagram : reel Decb_3AlIts (12 signes qui trahissent l'IA) ; Reddit : r/StableDiffusion 1vygmwv et 1wmtmfz (peau plastique H3)
