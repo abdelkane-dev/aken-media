@@ -47,3 +47,4 @@ Jeu : visage sérieux, aucun sourire ; regard sur le PC, puis caméra ; index le
 - vidIQ : 11 crédits le 2 janvier, +20 par jour à réclamer, remise à zéro le 1er février. Vidéo parlée : 6 crédits par seconde ; voix Guillaume : 1 crédit par 3 s. Dix secondes = environ 64 crédits.
 - **CRÉDITS RÉSERVÉS à la première vidéo : aucune autre dépense vidIQ** (ni commentaires, ni concurrents, ni images) tant qu'elle n'est pas faite. Réclamer les crédits chaque jour. Prévision : 31 le 3, 51 le 4, 71 le 5.
 - Rythme réaliste ensuite : une vidéo de 10 s tous les 3 à 4 jours.
+- **Accord d'Abdoul (2 janvier)** : vidéo de 10 s avec le texte validé, le mardi 5 janvier, environ 64 crédits, un seul essai. Création programmée le 5 à 00 h 10, envoi à Abdoul, publication à 18 h si aucun défaut. La routine des 2, 3 et 4 janvier réclame les crédits mais ne lance PAS cette vidéo.
