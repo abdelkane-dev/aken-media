@@ -40,3 +40,10 @@ Voyager perdait 94 % des spectateurs Instagram avant 3 s : l'accroche est la pri
 Validé par lui : environ 10 secondes au lieu d'une minute (crédits limités). L'image d'abord, puis l'animation seulement après son oui.
 Texte VALIDÉ par lui le 1er janvier : « Ta mère t'appelle, elle pleure, elle veut de l'argent. Sauf que c'est une IA. Raccroche, et rappelle-la toi-même. Toi, tu aurais envoyé ? »
 Jeu : visage sérieux, aucun sourire ; regard sur le PC, puis caméra ; index levé sur « Raccroche » ; petite avancée de la tête sur la question.
+
+## Point du 2 janvier : image validée, vidéo bloquée par les crédits
+- Image bureau VALIDÉE par Abdoul (fichier local `bureau6.jpg`, jamais versionné ; copie dans son Canva). Il veut plusieurs vidéos, la première au plus vite, dates libres.
+- Canva : vidéo refusée, limite IA du mois atteinte, retour le 1er février (et non le 1er janvier comme noté plus haut). Ne pas réessayer avant.
+- vidIQ : 11 crédits le 2 janvier, +20 par jour à réclamer, remise à zéro le 1er février. Vidéo parlée : 6 crédits par seconde ; voix Guillaume : 1 crédit par 3 s. Dix secondes = environ 64 crédits.
+- **CRÉDITS RÉSERVÉS à la première vidéo : aucune autre dépense vidIQ** (ni commentaires, ni concurrents, ni images) tant qu'elle n'est pas faite. Réclamer les crédits chaque jour. Prévision : 31 le 3, 51 le 4, 71 le 5.
+- Rythme réaliste ensuite : une vidéo de 10 s tous les 3 à 4 jours.

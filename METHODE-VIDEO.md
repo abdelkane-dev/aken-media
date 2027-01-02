@@ -160,3 +160,9 @@ One realistic vertical smartphone photo of the exact man in the references (same
 - Bouche détendue : lèvres à peine séparées, mâchoire relâchée, sans montrer les dents (shotkit.com, creativelive.com). Départ d'une vidéo parlée : expression neutre, bouche fermée ou à peine ouverte (hedra.com).
 - Ce qui fait faux : peau trop uniforme, symétrie parfaite (getimg.ai, scientificamerican.com). Pour les lèvres, déduction personnelle : contour trop net. Appliqué dans `outils/studio2/bouche_relachee.py`.
 - Couper le silence au début du son (cutout.pro).
+
+### Veille du 2 janvier : première vidéo (animation et accroche)
+- Partir d'une image : la consigne décrit surtout le MOUVEMENT, l'image donne déjà l'apparence ; l'écrire comme une chronologie (pixverse.ai, kapwing.com).
+- Accroche visuelle ou parlée dans les 1 à 1,5 premières secondes ; une personne immobile face caméra échoue, donc un mouvement dès le début (opus.pro, captions.ai). Blogs de vendeurs : à tester.
+- Sous-titres dès la première image, sans trop de texte ; une vidéo courte regardée en entier vaut mieux qu'une longue.
+- Clonage vocal : 3 à 10 s de voix peuvent suffire, selon l'expert Assane Gueye ; conseils : mot de passe familial, rappeler soi-même (dakaractu.com, lesoleil.sn). Rien trouvé de propre au Mali : ne pas l'affirmer.

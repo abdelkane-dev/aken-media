@@ -441,3 +441,6 @@ Fait et envoyé à Abdoul, en attente de son avis, rien de publié. Méthode et 
 - Vues du 25 au 31 déc. (4 vidéos, ancien style) : TikTok 584 à 708 ; Instagram 3 à 6 ; Facebook 9 à 74. « Bonne année » (environ 26 h) : TikTok 669, Facebook 46, Instagram 3. Instagram : 60 à 80 % partent avant 3 s (très peu de vues, chiffre fragile).
 - Commentaires YouTube NON vérifiés : 5 crédits nécessaires, 3 restants. Concurrents : non faits, même raison.
 - Vidéo du 5 janv. : 10 secondes et texte validés par Abdoul. Il veut voir l'image corrigée d'abord ; génération prévue le 2 janv. à 00 h 06 (retour des crédits). Aucune animation ni publication sans son oui sur l'image.
+
+## Point du 2 janvier 2027
+- Image du bureau validée. Première vidéo bloquée par les crédits (Canva : limite jusqu'au 1er février ; vidIQ : 11). Crédits vidIQ RÉSERVÉS à cette vidéo : voir la fin de `CALENDRIER-JANVIER-2027.md`. Rien publié ni programmé.
