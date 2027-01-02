@@ -154,3 +154,9 @@ One realistic vertical smartphone photo of the exact man in the references (same
 - Piège : la bouche de la photo t-shirt noir donne un petit sourire en coin une fois posée. Toujours regarder l'image entière, pas seulement le zoom.
 - Consigne d'animation à écrire : « small relaxed mouth, softly arched upper lip, corners at rest, lips never stretched or pressed ».
 - Correction (même jour) : la bouche copiée depuis une photo au flash a la bonne taille mais « semble un peu fausse » (lumière différente, pas d'ombre aux coins, moustache effacée). Méthode retenue : garder la bouche d'ORIGINE de l'image et la remodeler par points vers la vraie forme (`outils/studio2/remodele_bouche.py`, réglage 0,8). La photo sert de modèle de forme, jamais de morceau à coller.
+
+### RÈGLE ABSOLUE (rappel d'Abdoul, 2 janvier) : chercher en ligne AVANT chaque correction
+À CHAQUE remarque de sa part : d'abord une recherche en ligne, ensuite la retouche, jamais l'inverse. Retoucher l'existant (0 crédit) avant de régénérer ; annoncer le coût et le nombre d'essais avant toute dépense.
+- Bouche détendue : lèvres à peine séparées, mâchoire relâchée, sans montrer les dents (shotkit.com, creativelive.com). Départ d'une vidéo parlée : expression neutre, bouche fermée ou à peine ouverte (hedra.com).
+- Ce qui fait faux : peau trop uniforme, symétrie parfaite (getimg.ai, scientificamerican.com). Pour les lèvres, déduction personnelle : contour trop net. Appliqué dans `outils/studio2/bouche_relachee.py`.
+- Couper le silence au début du son (cutout.pro).
