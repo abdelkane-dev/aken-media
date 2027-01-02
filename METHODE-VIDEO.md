@@ -141,3 +141,8 @@ One realistic vertical smartphone photo of the exact man in the references (same
 - Les interdictions seules (« pas de sourire ») sont peu fiables : décrire ce qu'on VEUT voir, par exemple « regard fixe et inquiet, joues au repos » (hackernoon.com, artlist.io).
 - Quand l'outil part d'un son, c'est surtout la voix qui commande l'expression : voix plate = visage plat (aide HeyGen). Écrire une phrase qui porte l'émotion.
 - Ne pas laisser de long silence dans le plan : c'est là que notre essai a souri.
+
+### Image bureau n° 2 (2 janvier) : en attente de son avis
+- Références qui marchent : la TÊTE validée seule (recadrée, sans corps ni décor) + ses deux vraies photos. Donner l'ancienne image entière ferait recopier le torse et le PC de travers.
+- Prompt « Scène logique » suivi : PC droit devant lui, un seul écran, corps normal, lumière de gauche. 12 crédits.
+- Finition gratuite : `outils/studio2/finition_bureau2.py` (lèvres un peu affinées, peau un peu moins orange). Tête non réduite : déjà proportionnée.
