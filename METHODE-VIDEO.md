@@ -146,3 +146,10 @@ One realistic vertical smartphone photo of the exact man in the references (same
 - Références qui marchent : la TÊTE validée seule (recadrée, sans corps ni décor) + ses deux vraies photos. Donner l'ancienne image entière ferait recopier le torse et le PC de travers.
 - Prompt « Scène logique » suivi : PC droit devant lui, un seul écran, corps normal, lumière de gauche. 12 crédits.
 - Finition gratuite : `outils/studio2/finition_bureau2.py` (lèvres un peu affinées, peau un peu moins orange). Tête non réduite : déjà proportionnée.
+
+### Sa bouche au repos (2 janvier, mesurée sur ses 12 photos réelles) : règle
+- Retour sur l'image 2 : « c'est bien », taille des lèvres bonne, mais « trop serrée et trop étirée sur le côté ».
+- Sa vraie bouche : COURTE (environ 1,1 à 1,2 fois la largeur du nez ; l'IA faisait 1,3), lèvre du haut en arc, lèvre du bas ronde au milieu, coins qui tombent légèrement. Jamais une ligne droite et plate : c'est ça qui donne l'air « serré ».
+- L'IA étire la bouche à chaque génération : ne pas déformer, poser la vraie forme depuis une de ses photos de face (calage sur la ligne des lèvres, teinte accordée à la peau autour). Script local, photos jamais versionnées.
+- Piège : la bouche de la photo t-shirt noir donne un petit sourire en coin une fois posée. Toujours regarder l'image entière, pas seulement le zoom.
+- Consigne d'animation à écrire : « small relaxed mouth, softly arched upper lip, corners at rest, lips never stretched or pressed ».
